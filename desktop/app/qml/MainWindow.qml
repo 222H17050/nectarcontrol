@@ -9,7 +9,7 @@ import app.nectarcontrol
 NativeWindow {
     id: window
 
-    readonly property bool showWalkthrough: AppController.status === "ready" && !Preferences.walkthroughCompleted
+    readonly property bool showWalkthrough: false // Nectar Control: no first-run walkthrough
     readonly property bool welcome: AppController.status !== "ready" || showWalkthrough
     property string page: AppController.currentPage.length > 0 ? AppController.currentPage : "home"
     property string pendingSettingsSection: ""

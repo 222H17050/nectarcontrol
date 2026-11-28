@@ -112,9 +112,9 @@ Suggests:       NetworkManager
 
 %description
 Nectar Control links your Android phone and Linux desktop over your local
-network with end-to-end encryption: clipboard sync, notification
-mirroring, file transfer, screen, camera and audio streaming, and texts
-and calls.
+network with end-to-end encryption, then lets the phone control the PC with
+touchpad, air mouse, keyboard, voice dictation, presentation, gamepad and
+the PC screen.
 
 %install
 cp -a "${TREE}/usr" "%{buildroot}/"

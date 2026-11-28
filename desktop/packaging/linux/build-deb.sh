@@ -201,10 +201,11 @@ Recommends: fuse3, curl | wget, libavcodec62 | libavcodec61 | libavcodec60, libo
 Suggests: v4l2loopback-dkms, ffmpeg, network-manager
 Maintainer: thtbee <https://github.com/thtbee/nectarlink>
 Homepage: https://github.com/thtbee/nectarlink
-Description: Connect your Android phone and Linux PC over LAN
- Nectar Control links your Android phone and Linux desktop over your local
- network with end-to-end encryption, clipboard sync, notification
- mirroring, file transfer, screen/camera/audio streaming, and SMS/calls.
+Description: Pair an Android phone with a Linux PC and control it
+ Nectar Control pairs your phone with a Linux PC over the local network with
+ end-to-end encryption, then lets the phone control the PC: touchpad, air
+ mouse, keyboard, voice dictation, presentation remote, gamepad and viewing
+ the PC screen.
 EOF
 
 cat > "${PKG_ROOT}/DEBIAN/postinst" <<'EOF'

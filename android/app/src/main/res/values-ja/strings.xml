@@ -441,7 +441,6 @@
 
 <string name="walkthrough_welcome_title">スマートフォンとPCを連携させる</string>
 
-<string name="walkthrough_welcome_subtitle">通知、通話、メッセージ、ファイル、クリップボード、カメラ、画面をPCと共有します。</string>
 
 <string name="walkthrough_welcome_tls_title">エンドツーエンド暗号化（TLS 1.3）</string>
 

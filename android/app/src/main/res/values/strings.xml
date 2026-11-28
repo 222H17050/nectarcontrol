@@ -13,7 +13,7 @@
 
 <string name="action_show_code">Pair a phone or tablet instead</string>
 
-<string name="pair_scan_hint">On your PC, open Nectar Control. Point the camera at the code it shows. Another phone or tablet shows its code under Pair a phone or tablet.</string>
+<string name="pair_scan_hint">On your PC, open Nectar Control and point the camera at the code it shows.</string>
 
 <string name="pair_nearby_title">Pair nearby</string>
 
@@ -442,7 +442,7 @@
 
 <string name="walkthrough_welcome_title">Link your phone and PC</string>
 
-<string name="walkthrough_welcome_subtitle">Notifications, calls, messages, files, clipboard, camera and screen, shared with your PC.</string>
+<string name="walkthrough_welcome_subtitle">Pair your phone with a PC and control it: touchpad, air mouse, keyboard, voice, presentation, gamepad and screen.</string>
 
 <string name="walkthrough_welcome_tls_title">End-to-end encrypted (TLS 1.3)</string>
 
@@ -466,7 +466,7 @@
 
 <string name="walkthrough_perm_notif_title">Notifications</string>
 
-<string name="walkthrough_perm_notif_does">See, dismiss, and reply to phone notifications and control media on your PC.</string>
+<string name="walkthrough_perm_notif_does">Show connection status while Nectar Control runs in the background.</string>
 
 <string name="walkthrough_perm_battery_title">Unrestricted battery</string>
 
@@ -492,7 +492,7 @@
 
 <string name="pair_link_title">Pair with %1$s?</string>
 
-<string name="pair_link_body">A pairing link was opened. Pair only if you just scanned or opened this device\'s code yourself. A paired device can receive this phone\'s notifications and messages.</string>
+<string name="pair_link_body">A pairing link was opened. Pair only if you just scanned or opened this device\'s code yourself. A paired device can control your PC.</string>
 
 <string name="pair_link_confirm">Pair</string>
 
