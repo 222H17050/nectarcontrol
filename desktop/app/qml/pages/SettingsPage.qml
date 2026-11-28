@@ -101,7 +101,6 @@ Item {
         { id: "notifications", title: qsTr("Notifications"), icon: Icons.bell, subtitle: qsTr("Do not disturb & app rules") },
         { id: "files_sync", title: qsTr("Files & Sync"), icon: Icons.folder, subtitle: qsTr("Folder sync, storage & recordings") },
         { id: "shortcuts", title: qsTr("Shortcuts & Rules"), icon: Icons.bolt, subtitle: qsTr("Hotkeys & automations") },
-        { id: "agents", title: qsTr("AI agents"), icon: Icons.terminal, subtitle: qsTr("Assistants that use your devices") },
         { id: "storage", title: qsTr("Storage & Privacy"), icon: Icons.clipboardList, subtitle: qsTr("History, caches & retention") },
         { id: "connection", title: qsTr("Connection & About"), icon: Icons.wifi, subtitle: qsTr("Doctor, Wake-on-LAN, API & version") },
         { id: "updates", title: qsTr("Updates"), icon: Icons.download, subtitle: qsTr("Checks, channel & what's new") },
@@ -4114,15 +4113,6 @@ Item {
                 sourceComponent: Component {
                     PhoneInstallPane { width: parent ? parent.width : 0 }
                 }
-            }
-
-            // ================================================================
-            // AI AGENTS
-            // ================================================================
-            AgentsSection {
-                readonly property string settingsSection: "agents"
-                visible: page.currentSection === "agents"
-                width: visible ? parent.width : 0
             }
 
             // ================================================================

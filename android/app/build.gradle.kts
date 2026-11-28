@@ -41,7 +41,7 @@ android {
     ndkVersion = "30.0.16248370"
 
     defaultConfig {
-        applicationId = "app.nectarlink"
+        applicationId = "app.nectartv"
         minSdk = 26
         targetSdk = 37
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -68,9 +68,8 @@ android {
 
     // Release builds are signed with the project's key when CI provides it
     // (NECTARLINK_KEYSTORE: a .jks file; NECTARLINK_KEYSTORE_PASSWORD).
-    // Without it, a local release build is signed with the debug key so it can be
-    // installed over a debug build for testing. Never publish such a build: the
-    // release workflow refuses to run without the key and verifies the signature.
+    // Without it, release builds are signed with the debug key so the APK can
+    // be sideloaded. It is not suitable for an app store.
     val keystore = System.getenv("NECTARLINK_KEYSTORE")?.let(::file)?.takeIf { it.exists() }
     signingConfigs {
         if (keystore != null) {

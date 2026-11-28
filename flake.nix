@@ -73,7 +73,6 @@ EOF
 
           cargoBuildFlags = [
             "-p" "nectarlink-desktop"
-            "-p" "nectarlink-cli"
           ];
 
           doCheck = false;

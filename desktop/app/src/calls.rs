@@ -111,6 +111,7 @@ pub fn active(device: DeviceId) -> Option<CallState> {
 }
 
 /// Every ringing or active call, as `(device, call, is_ringing)`.
+#[allow(dead_code)]
 pub fn all() -> Vec<(DeviceId, CallState, bool)> {
     let mut out: Vec<_> = ringing(|r| r.iter().map(|(d, c)| (*d, c.clone(), true)).collect());
     out.extend(in_progress(|c| c.iter().map(|(d, call)| (*d, call.clone(), false)).collect::<Vec<_>>()));

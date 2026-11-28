@@ -80,6 +80,7 @@ pub fn forward_to_phones(app_name: &str, title: &str, text: &str) -> bool {
 
 /// Like [`forward_to_phones`], for a notice that only confirms something
 /// happened: it goes away again after `shown_for` (#705).
+#[allow(dead_code)]
 pub fn forward_briefly(app_name: &str, title: &str, text: &str, shown_for: std::time::Duration) {
     let Some(key) = post(app_name, title, text) else { return };
     if let Some(node) = core_host::node() {

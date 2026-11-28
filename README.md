@@ -1,22 +1,24 @@
+> **Nectar TV** is a fork of [NectarLink](https://github.com/thtbee/nectarlink),
+> trimmed down to a Linux TV receiver + Android remote. See [FORK-NOTICE.md](FORK-NOTICE.md).
+
 <div align="center">
 
 <img src="assets/brand/icon.svg" alt="" width="96" height="96">
 
-# NectarLink
+# Nectar TV
 
-**Your Android phone and your PC, working as one.**
+**Your Android phone and your TV, working as one.**
 
-Notifications, messages, calls, clipboard, files, photos, screen mirroring and
-phone apps in windows, between Android and Windows 10 (2004+), Windows 11 or Linux. Free and open source.
-Local-first, end-to-end encrypted, no account and no cloud.
+Photos, media, a simple Deck and remote control, between Android and Linux.
+Free and open source, local-first, end-to-end encrypted, no account and no cloud.
 
 Hi, I'm Bee, and yes, a bee built an app called NectarLink. I build cool stuff
 in the open on [𝕏 @thtbee_](https://x.com/thtbee_), so come see what's next.
 Feedback, bugs or ideas? DM me directly, or come hang out in the
 [Hive on Discord](https://discord.gg/AA2Dp8PYqf).
 
-[![Latest release](https://img.shields.io/github/v/release/thtbee/nectarlink?label=download)](https://github.com/thtbee/nectarlink/releases/latest)
-[![CI](https://github.com/thtbee/nectarlink/actions/workflows/ci.yml/badge.svg)](https://github.com/thtbee/nectarlink/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/222H17050/nectartv?label=download)](https://github.com/222H17050/nectartv/releases/latest)
+[![CI](https://github.com/222H17050/nectartv/actions/workflows/ci.yml/badge.svg)](https://github.com/222H17050/nectartv/actions/workflows/ci.yml)
 [![Apps: GPL-3.0-or-later](https://img.shields.io/badge/apps-GPL--3.0--or--later-blue)](LICENSE)
 [![Core: MPL-2.0](https://img.shields.io/badge/core-MPL--2.0-blue)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-the%20Hive-5865F2?logo=discord&logoColor=white)](https://discord.gg/AA2Dp8PYqf)
