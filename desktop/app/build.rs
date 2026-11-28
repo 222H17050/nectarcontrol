@@ -1,0 +1,431 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! Builds the QML module `app.nectarcontrol` (compiled QML, Rust QObjects, C++
+//! helpers), bundles fonts, gives the executable its icon and version info,
+//! and links the Windows libraries the C++ helpers use.
+
+use std::{
+    fs,
+    path::{Path, PathBuf},
+};
+
+use cxx_qt_build::{CxxQtBuilder, QmlFile, QmlModule};
+
+#[path = "src/mark.rs"]
+mod mark;
+
+/// QML needed for pairing/devices, Control PC consent and shared appearance.
+const QML: &[&str] = &[
+    "qml/App.qml",
+    "qml/LaserOverlay.qml",
+    "qml/MainWindow.qml",
+    "qml/components/Avatar.qml",
+    "qml/components/Button.qml",
+    "qml/components/CaptionButtons.qml",
+    "qml/components/Card.qml",
+    "qml/components/Chip.qml",
+    "qml/components/CodeDigits.qml",
+    "qml/components/DeviceMenu.qml",
+    "qml/components/Divider.qml",
+    "qml/components/GlassRim.qml",
+    "qml/components/Icon.qml",
+    "qml/components/IconButton.qml",
+    "qml/components/ListRow.qml",
+    "qml/components/NavItem.qml",
+    "qml/components/QrCode.qml",
+    "qml/components/RoundedImage.qml",
+    "qml/components/ScrollRail.qml",
+    "qml/components/Segmented.qml",
+    "qml/components/Sheet.qml",
+    "qml/components/Spinner.qml",
+    "qml/components/StatusDot.qml",
+    "qml/components/SwitchBar.qml",
+    "qml/components/Toggle.qml",
+    "qml/components/Txt.qml",
+    "qml/components/ValueSlider.qml",
+    "qml/components/WheelScroll.qml",
+    "qml/pages/PairingPanel.qml",
+    "qml/pages/SettingsPage.qml",
+    "qml/pages/WalkthroughPage.qml",
+    "qml/pages/WelcomePage.qml",
+];
+
+const QML_SINGLETONS: &[&str] = &["qml/Tokens.qml", "qml/Theme.qml", "qml/Icons.qml", "qml/Links.qml"];
+
+const FONTS: &[&str] =
+    &["Figtree.ttf", "InstrumentSerif-Regular.ttf", "SpaceMono-Regular.ttf", "SpaceMono-Bold.ttf"];
+
+fn write_if_changed(path: &Path, content: impl AsRef<[u8]>) {
+    let bytes = content.as_ref();
+    if fs::read(path).ok().as_deref() != Some(bytes) {
+        fs::write(path, bytes).unwrap_or_else(|e| panic!("write {}: {e}", path.display()));
+    }
+}
+
+fn fonts_qrc() -> PathBuf {
+    let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts");
+    let mut qrc = String::from("<RCC>\n  <qresource prefix=\"/fonts\">\n");
+    for font in FONTS {
+        let path = dir.join(font).canonicalize().unwrap_or_else(|e| panic!("missing font {font}: {e}"));
+        println!("cargo::rerun-if-changed={}", path.display());
+        let path = path.display().to_string().trim_start_matches(r"\\?\").replace('\\', "/");
+        qrc.push_str(&format!("    <file alias=\"{font}\">{path}</file>\n"));
+    }
+    qrc.push_str("  </qresource>\n</RCC>\n");
+    let out = PathBuf::from(std::env::var_os("OUT_DIR").expect("OUT_DIR")).join("fonts.qrc");
+    write_if_changed(&out, qrc);
+    out
+}
+
+const ICON_SIZES: &[u32] = &[16, 20, 24, 32, 40, 48, 64, 256];
+
+fn icon_file() -> Vec<u8> {
+    let images: Vec<Vec<u8>> = ICON_SIZES
+        .iter()
+        .map(|&size| {
+            let rgba = mark::render(size as usize);
+            let mask_row = size.div_ceil(32) * 4;
+            let mut image = Vec::new();
+            for field in [40, size, size * 2] {
+                image.extend_from_slice(&field.to_le_bytes());
+            }
+            image.extend_from_slice(&1u16.to_le_bytes());
+            image.extend_from_slice(&32u16.to_le_bytes());
+            image.extend_from_slice(&[0; 24]);
+            for row in rgba.chunks_exact(size as usize * 4).rev() {
+                for p in row.as_chunks::<4>().0 {
+                    image.extend_from_slice(&[p[2], p[1], p[0], p[3]]);
+                }
+            }
+            image.resize(image.len() + (mask_row * size) as usize, 0);
+            image
+        })
+        .collect();
+    let count = u16::try_from(images.len()).expect("a few sizes");
+    let mut ico = Vec::new();
+    for field in [0u16, 1, count] {
+        ico.extend_from_slice(&field.to_le_bytes());
+    }
+    let mut offset = 6 + 16 * images.len();
+    for (&size, image) in ICON_SIZES.iter().zip(&images) {
+        let side = u8::try_from(size).unwrap_or(0);
+        ico.extend_from_slice(&[side, side, 0, 0]);
+        ico.extend_from_slice(&1u16.to_le_bytes());
+        ico.extend_from_slice(&32u16.to_le_bytes());
+        ico.extend_from_slice(&u32::try_from(image.len()).expect("small").to_le_bytes());
+        ico.extend_from_slice(&u32::try_from(offset).expect("small").to_le_bytes());
+        offset += image.len();
+    }
+    for image in images {
+        ico.extend_from_slice(&image);
+    }
+    ico
+}
+
+const SHADERS: &[&str] = &["darken.frag", "glassrim.frag", "hive.frag"];
+
+fn shaders_qrc() -> PathBuf {
+    let src = Path::new(env!("CARGO_MANIFEST_DIR")).join("shaders");
+    let out = PathBuf::from(std::env::var_os("OUT_DIR").expect("OUT_DIR"));
+    let qsb = std::env::var_os("QMAKE")
+        .map(PathBuf::from)
+        .and_then(|qmake| qmake.parent().map(|bin| bin.join("qsb")))
+        .unwrap_or_else(|| PathBuf::from("qsb"));
+    let mut qrc = String::from("<RCC>\n  <qresource prefix=\"/shaders\">\n");
+    for shader in SHADERS {
+        let source = src.join(shader);
+        let committed = src.join(format!("{shader}.qsb"));
+        println!("cargo::rerun-if-changed={}", source.display());
+        println!("cargo::rerun-if-changed={}", committed.display());
+        let built = out.join(format!("{shader}.qsb"));
+        let compiled = std::process::Command::new(&qsb)
+            .args(["--glsl", "100es,120,150", "--hlsl", "50", "--msl", "12", "-o"])
+            .arg(&built)
+            .arg(&source)
+            .status()
+            .is_ok_and(|s| s.success());
+        let path = if compiled { built } else { committed };
+        let path = path.display().to_string().replace('\\', "/");
+        qrc.push_str(&format!("    <file alias=\"{shader}.qsb\">{path}</file>\n"));
+    }
+    qrc.push_str("  </qresource>\n</RCC>\n");
+    let qrc_path = out.join("shaders.qrc");
+    write_if_changed(&qrc_path, qrc);
+    qrc_path
+}
+
+fn windows_resources() {
+    let out = PathBuf::from(std::env::var_os("OUT_DIR").expect("OUT_DIR"));
+    let ico = out.join("nectar-control.ico");
+    write_if_changed(&ico, icon_file());
+    let version = std::env::var("CARGO_PKG_VERSION").expect("version");
+    let numbers: Vec<&str> = version.split(['.', '-', '+']).take(3).collect();
+    let numeric = format!("{},0", numbers.join(","));
+    let rc = format!(
+        r#"IDI_ICON1 ICON "{ico}"
+1 VERSIONINFO
+FILEVERSION {numeric}
+PRODUCTVERSION {numeric}
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "The Nectar Control contributors"
+      VALUE "FileDescription", "Nectar Control"
+      VALUE "FileVersion", "{version}"
+      VALUE "InternalName", "nectar-control"
+      VALUE "LegalCopyright", "GPL-3.0-or-later"
+      VALUE "OriginalFilename", "nectar-control.exe"
+      VALUE "ProductName", "Nectar Control"
+      VALUE "ProductVersion", "{version}"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
+"#,
+        ico = ico.display().to_string().replace('\\', "/"),
+    );
+    let rc_path = out.join("nectar-control.rc");
+    write_if_changed(&rc_path, rc);
+    embed_resource::compile(&rc_path, embed_resource::NONE).manifest_required().expect("compile resources");
+}
+
+fn find_lrelease() -> Option<PathBuf> {
+    if let Ok(custom) = std::env::var("LRELEASE") {
+        let p = PathBuf::from(custom);
+        if p.is_file() {
+            return Some(p);
+        }
+    }
+    let qt_bins = [
+        std::env::var_os("QMAKE").map(PathBuf::from).and_then(|q| q.parent().map(Path::to_path_buf)),
+        std::env::var_os("QT_ROOT_DIR").map(|root| PathBuf::from(root).join("bin")),
+    ];
+    for bin_dir in qt_bins.into_iter().flatten() {
+        for name in ["lrelease", "lrelease.exe", "lrelease-qt6"] {
+            let candidate = bin_dir.join(name);
+            if candidate.is_file() {
+                return Some(candidate);
+            }
+        }
+    }
+    for candidate in [
+        "/usr/lib/qt6/bin/lrelease",
+        "/usr/lib64/qt6/bin/lrelease",
+        "/usr/bin/lrelease-qt6",
+        "/usr/bin/lrelease",
+    ] {
+        let p = PathBuf::from(candidate);
+        if p.is_file() {
+            return Some(p);
+        }
+    }
+    None
+}
+
+fn offered_languages(manifest_dir: &Path) -> std::collections::HashSet<String> {
+    let mut set = std::collections::HashSet::new();
+    let i18n_rs = manifest_dir.join("src").join("i18n.rs");
+    println!("cargo:rerun-if-changed={}", i18n_rs.display());
+    let Ok(src) = fs::read_to_string(&i18n_rs) else { return set };
+    let Some((_, rest)) = src.split_once("pub const LANGUAGES") else { return set };
+    let Some((table, _)) = rest.split_once("];") else { return set };
+    for part in table.split('(').skip(1) {
+        if let Some(after_quote) = part.strip_prefix('"')
+            && let Some((code, _)) = after_quote.split_once('"')
+            && !code.is_empty()
+        {
+            set.insert(code.to_string());
+        }
+    }
+    set
+}
+
+fn compile_translations() {
+    let Ok(manifest_dir) = std::env::var("CARGO_MANIFEST_DIR") else { return };
+    let manifest_path = Path::new(&manifest_dir);
+    let offered = offered_languages(manifest_path);
+    let i18n_dir = manifest_path.join("i18n");
+    println!("cargo:rerun-if-changed={}", i18n_dir.display());
+    let Ok(entries) = fs::read_dir(&i18n_dir) else { return };
+    let ts_files: Vec<PathBuf> = entries
+        .flatten()
+        .map(|e| e.path())
+        .filter(|p| p.extension().and_then(|s| s.to_str()) == Some("ts"))
+        .collect();
+    for ts in &ts_files {
+        println!("cargo:rerun-if-changed={}", ts.display());
+    }
+    if ts_files.is_empty() {
+        return;
+    }
+    let Some(lrelease) = find_lrelease() else {
+        println!(
+            "cargo:warning=lrelease not found; skipping .qm compilation (install qt6-l10n-tools or set LRELEASE)"
+        );
+        return;
+    };
+    let Ok(out_dir) = std::env::var("OUT_DIR") else { return };
+    let out_path = PathBuf::from(out_dir);
+    let profile_dir = out_path.ancestors().nth(3).map(Path::to_path_buf);
+
+    for ts in ts_files {
+        let Some(stem) = ts.file_stem().and_then(|s| s.to_str()) else { continue };
+        let Some(lang) = stem.strip_prefix("nectarcontrol_") else { continue };
+        if !offered.contains(lang) {
+            continue;
+        }
+        let qm_name = format!("{stem}.qm");
+        let out_qm = out_path.join(&qm_name);
+        let compiled = std::process::Command::new(&lrelease)
+            .arg("-silent")
+            .arg(&ts)
+            .arg("-qm")
+            .arg(&out_qm)
+            .status()
+            .is_ok_and(|s| s.success());
+        if !compiled {
+            println!("cargo:warning={} couldn't compile {}", lrelease.display(), ts.display());
+        }
+        if compiled && let Some(ref target_dir) = profile_dir {
+            let _ = fs::copy(&out_qm, target_dir.join(&qm_name));
+        }
+    }
+}
+
+fn main() {
+    println!("cargo::rustc-check-cfg=cfg(linux_ffmpeg_video)");
+    println!("cargo::rustc-check-cfg=cfg(linux_gst_nvenc)");
+    if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("linux") {
+        build_linux_video_codec();
+        println!("cargo:rerun-if-changed=cpp/linux_gst_nvenc.cpp");
+        if let Ok(gst) = pkg_config::Config::new().cargo_metadata(false).probe("gstreamer-app-1.0")
+            && let Ok(video) = pkg_config::Config::new().cargo_metadata(false).probe("gstreamer-video-1.0")
+        {
+            cc::Build::new()
+                .cpp(true)
+                .std("c++17")
+                .includes(gst.include_paths.into_iter().chain(video.include_paths))
+                .file("cpp/linux_gst_nvenc.cpp")
+                .compile("nectarcontrol_gst_nvenc");
+            println!("cargo:rustc-link-lib=dl");
+            println!("cargo::rustc-cfg=linux_gst_nvenc");
+        }
+    }
+    println!("cargo:rerun-if-changed=src/mark.rs");
+    for qml in QML.iter().chain(QML_SINGLETONS.iter()) {
+        println!("cargo:rerun-if-changed={qml}");
+    }
+    if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("windows") {
+        windows_resources();
+    }
+    if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("linux") {
+        compile_translations();
+    }
+    let module = QmlModule::new("app.nectarcontrol")
+        .qml_files(QML.iter().map(|f| QmlFile::from(*f)))
+        .qml_files(QML_SINGLETONS.iter().map(|f| QmlFile::from(*f).singleton(true)));
+    let mut builder = CxxQtBuilder::new_qml_module(module).qt_module("Quick");
+    if matches!(std::env::var("CARGO_CFG_TARGET_OS").as_deref(), Ok("linux" | "macos")) {
+        builder = builder.qt_module("Widgets");
+    }
+    builder
+        .include_dir("cpp")
+        .cpp_files([
+            "cpp/app_helpers.cpp",
+            "cpp/native_window.h",
+            "cpp/native_window.cpp",
+            "cpp/video_view.h",
+            "cpp/video_view.cpp",
+        ])
+        .qrc(fonts_qrc())
+        .qrc(shaders_qrc())
+        .files([
+            "src/bridge/native.rs",
+            "src/bridge/app.rs",
+            "src/bridge/devices.rs",
+            "src/bridge/pairing.rs",
+            "src/bridge/prefs.rs",
+        ])
+        .build();
+
+    if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("windows") {
+        println!("cargo:rustc-link-lib=dwmapi");
+        println!("cargo:rustc-link-lib=ole32");
+        println!("cargo:rustc-link-lib=shell32");
+        println!("cargo:rustc-link-lib=user32");
+    } else if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("linux") {
+        println!("cargo:rustc-link-lib=Qt6Quick");
+        println!("cargo:rustc-link-lib=Qt6Widgets");
+        println!(
+            "cargo:rustc-link-arg=-Wl,-rpath,$ORIGIN:$ORIGIN/lib:$ORIGIN/../lib:$ORIGIN/../lib/nectarcontrol/lib"
+        );
+    } else if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("macos") {
+        build_macos_share();
+        build_macos_audio_loopback();
+        println!("cargo:rustc-link-lib=framework=AppKit");
+        println!("cargo:rustc-link-lib=framework=CoreGraphics");
+        println!("cargo:rustc-link-lib=framework=CoreAudio");
+        println!("cargo:rustc-link-lib=framework=AudioToolbox");
+        println!("cargo:rustc-link-lib=framework=IOKit");
+        println!("cargo:rustc-link-lib=framework=ScreenCaptureKit");
+        println!("cargo:rustc-link-lib=framework=CoreMedia");
+        println!("cargo:rustc-link-lib=framework=Foundation");
+    }
+    println!("cargo:rerun-if-changed=cpp/app_helpers.h");
+    println!("cargo:rerun-if-changed=cpp/app_helpers.cpp");
+    println!("cargo:rerun-if-changed=cpp/native_window.h");
+    println!("cargo:rerun-if-changed=cpp/native_window.cpp");
+    println!("cargo:rerun-if-changed=cpp/video_view.h");
+    println!("cargo:rerun-if-changed=cpp/video_view.cpp");
+}
+
+fn build_linux_video_codec() {
+    println!("cargo::rerun-if-changed=cpp/linux_video_codec.h");
+    println!("cargo::rerun-if-changed=cpp/linux_video_codec.cpp");
+    println!("cargo::rerun-if-changed=cpp/linux_video_builtin.h");
+    println!("cargo::rerun-if-changed=cpp/linux_video_dispatch.cpp");
+    let libraries =
+        ["libavcodec", "libavutil"].map(|name| pkg_config::Config::new().cargo_metadata(false).probe(name));
+    let [Ok(codec), Ok(util)] = libraries else { return };
+    let mut build = cc::Build::new();
+    build
+        .cpp(true)
+        .std("c++17")
+        .define("NECTARCONTROL_BUILTIN_VIDEO", None)
+        .file("cpp/linux_video_codec.cpp");
+    for path in codec.include_paths.iter().chain(&util.include_paths) {
+        build.include(path);
+    }
+    cc::Build::new()
+        .cpp(true)
+        .std("c++17")
+        .file("cpp/linux_video_dispatch.cpp")
+        .compile("nectarcontrol_linux_video_dispatch");
+    build.compile("nectarcontrol_linux_video_codec");
+    println!("cargo::rustc-link-lib=dl");
+    println!("cargo::rustc-cfg=linux_ffmpeg_video");
+}
+
+fn build_macos_share() {
+    println!("cargo::rerun-if-changed=cpp/mac_share.mm");
+    cc::Build::new()
+        .file("cpp/mac_share.mm")
+        .flag("-fobjc-arc")
+        .flag("-std=c++17")
+        .compile("nectarcontrol_mac_share");
+}
+
+fn build_macos_audio_loopback() {
+    println!("cargo::rerun-if-changed=cpp/mac_audio_loopback.mm");
+    cc::Build::new()
+        .file("cpp/mac_audio_loopback.mm")
+        .flag("-fobjc-arc")
+        .flag("-std=c++17")
+        .compile("nectarcontrol_mac_audio_loopback");
+}

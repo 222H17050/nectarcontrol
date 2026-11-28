@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.4
+Name=Nectar Control
+GenericName=Remote Control
+Comment=Pair your Android phone, control this PC and share its screen over LAN
+Exec=nectar-control %U
+Icon=nectarcontrol
+Terminal=false
+Categories=Network;RemoteAccess;
+Keywords=android;phone;pair;remote;control;mirror;screen;
+StartupNotify=true
+StartupWMClass=nectarcontrol
+MimeType=x-scheme-handler/nectarcontrol;

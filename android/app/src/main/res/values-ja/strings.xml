@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+<string name="app_name">Nectar Control</string>
+
+<string name="pair_title">PCとペアリングする</string>
+
+<string name="pair_show_title">スマートフォンやタブレットをペアリングする</string>
+
+<string name="pair_show_hint">もう一方のスマートフォンやタブレットでNectar Controlを開き、「ペアリング」をタップして、このコードをスキャンしてください。</string>
+
+<string name="pair_show_qr_desc">別のスマートフォンやタブレットとのペアリングコード</string>
+
+<string name="action_show_code">代わりにスマートフォンやタブレットをペアリングする</string>
+
+<string name="pair_scan_hint">PCでNectar Controlを開きます。表示されているコードにカメラをかざしてください。別のスマートフォンやタブレットの「スマートフォンやタブレットをペアリングする」欄に、そのデバイスのコードが表示されます。</string>
+
+<string name="pair_nearby_title">近くのデバイスとペアリング</string>
+
+<string name="pair_nearby_hint">PCでNectar Controlを開き、ペアリング画面を表示したままにしてください。ここに表示されます。</string>
+
+<string name="pair_looking">PCを検索中…</string>
+
+<string name="pair_joining">ペアリング…</string>
+
+<string name="pair_connecting">%1$sに接続中…</string>
+
+<string name="pair_waiting">%1$sを待機中…</string>
+
+<string name="pair_check_code">コードを確認してください</string>
+
+<string name="pair_compare_hint">%1$sに同じコードが表示されるようにしてください。これにより、途中で他の人がペアリングするのを防げます。</string>
+
+<string name="pair_done_title">ペアリング済み</string>
+
+<string name="pair_done">%1$s はこのスマートフォンとペアリングされています。</string>
+
+<string name="pair_failed_title">ペアリングがうまくいきませんでした</string>
+
+<string name="pair_failed_rejected">コードが一致しなかったため、何もペアリングされませんでした。</string>
+
+<string name="pair_failed_declined">いずれかのデバイスでペアリングが拒否されました。</string>
+
+<string name="pair_failed_expired">コードの有効期限が切れました。PCで新しいコードを表示してください。</string>
+
+<string name="pair_failed_unreachable">PCに接続できませんでした。両方が同じネットワークにつながっているか確認してください。</string>
+
+<string name="pair_failed_not_pairing">相手のデバイスはペアリングの準備ができていません。相手のペアリング画面を開いてから、もう一度お試しください。</string>
+
+<string name="pair_failed_other">それはNectar Controlのペアリングコードではないか、何か不具合が起きたようです。</string>
+
+<string name="your_pc">お使いのPC</string>
+
+<string name="camera_permission_needed">Nectar Controlでペアリングコードを読み取るにはカメラが必要です。記録されるものはありません。</string>
+
+<string name="ringing_title">%1$s がスマートフォンを鳴らしています</string>
+
+<string name="ringing_title_unknown">PCがスマートフォンを鳴らしています</string>
+
+<string name="settings_title">設定</string>
+
+<string name="settings_search">設定を検索</string>
+
+<string name="settings_search_none">一致する設定はありません。</string>
+
+<string name="settings_appearance">外観</string>
+
+<string name="settings_theme">テーマ</string>
+
+<string name="settings_mode">モード</string>
+
+<string name="settings_language">言語</string>
+
+<string name="settings_dynamic_color">壁紙の色</string>
+
+<string name="settings_devices">PC</string>
+
+<string name="settings_about">概要</string>
+
+<string name="channel_pc_media">PCでのメディア</string>
+
+<string name="media_on">%2$s の %1$s</string>
+
+<string name="media_play">再生</string>
+
+<string name="media_pause">一時停止</string>
+
+<string name="media_next">次へ</string>
+
+<string name="media_previous">前へ</string>
+
+<string name="settings_control">PCからの操作</string>
+
+<string name="action_stop">停止</string>
+
+<string name="action_close_all">すべて閉じる</string>
+
+<string name="background_title">バックグラウンドでも連絡可能な状態を維持</string>
+
+<string name="background_text">Androidがバッテリー節約のためNectar Controlを一時停止しているため、PCから接続できません。バックグラウンドで動作させたままにしてください。</string>
+
+<string name="settings_background_title">バックグラウンドとバッテリー</string>
+
+<string name="settings_run_in_background">バックグラウンドで動作する</string>
+
+<string name="battery_open_oem_settings">バッテリー設定</string>
+
+<string name="battery_guide_samsung">Samsung端末の場合：「アプリ情報」＞「バッテリー」を開き、「制限なし」を選択します。次に、「デバイスケア」＞「バッテリー」＞「バックグラウンド使用の制限」で、Nectar Controlがスリープ状態にならないように設定してください。</string>
+
+<string name="battery_guide_xiaomi">Xiaomi / HyperOS / MIUI の場合：Nectar Control の「自動起動」をオンにし、「アプリ情報」＞「バッテリー セーバー」で「制限なし」を選択してください。</string>
+
+<string name="battery_guide_oneplus">OnePlus / OxygenOS の場合：アプリ情報 › バッテリー使用量を開き、「バックグラウンド動作を許可」と「自動起動を許可」をオンにします。</string>
+
+<string name="battery_guide_oppo_realme">Oppo / Realmeの場合：アプリ情報 › バッテリー使用量を開き、「バックグラウンド動作を許可」と「自動起動を許可」をオンにします。</string>
+
+<string name="battery_guide_vivo">Vivo / Funtouch / OriginOS の場合：アプリ情報を開く › バッテリー › 「制限なし（バックグラウンドでの電力使用量が多い）」を選択し、自動起動を許可してください。</string>
+
+<string name="battery_guide_huawei">Huawei / Honorの場合：アプリ起動（電話管理）を開く › 「Nectar Controlの自動管理」をオフにし、「自動起動」「セカンダリ起動」「バックグラウンド実行」はオンのままにする。</string>
+
+<string name="battery_guide_pixel">Pixelの場合：アプリ情報を開く › アプリのバッテリー使用量 › 「バックグラウンドでの使用を許可」をタップし、「制限なし」を選択します。</string>
+
+<string name="theme_hive">Hive</string>
+
+<string name="support_title">Nectar Controlを支援</string>
+
+<string name="settings_comb_motion">蜂の巣のアニメーション</string>
+
+<string name="theme_bloom">Bloom</string>
+
+<string name="theme_graphite">Graphite</string>
+
+<string name="mode_light">ライト</string>
+
+<string name="mode_dark">ダーク</string>
+
+<string name="core_failed">Nectar Controlを起動できませんでした: %1$s</string>
+
+<string name="action_pair">ペアリング</string>
+
+<string name="action_pair_nearby">代わりに近くのデバイスとペアリングする</string>
+
+<string name="action_scan_instead">代わりにコードをスキャンする</string>
+
+<string name="action_codes_match">コードが一致します</string>
+
+<string name="action_codes_differ">一致していません</string>
+
+<string name="action_try_again">もう一度お試しください</string>
+
+<string name="action_cancel">キャンセル</string>
+
+<string name="action_allow_camera">カメラを許可</string>
+
+<string name="action_ring_pc">PCを鳴らす</string>
+
+<string name="action_stop_ringing">鳴り止ませる</string>
+
+<string name="action_stop_service">オフにする</string>
+
+<string name="action_unpair">ペアリング解除</string>
+
+<string name="action_pair_new">別のPCとペアリングする</string>
+
+<string name="action_refresh">更新</string>
+
+<string name="action_unlock_pc">PCのロックを解除</string>
+
+<string name="pc_unlock_unavailable">PCをロックし、両方の端末が同じネットワークに接続されている状態でもう一度お試しください。</string>
+
+<string name="action_sleep_pc">スリープ</string>
+
+<string name="pc_restart_requested">%1$s に再起動を要求しました。</string>
+
+<string name="action_wake_pc">起動</string>
+
+<string name="action_disconnect">切断</string>
+
+<string name="action_stop_reconnecting">再接続を停止する</string>
+
+<string name="action_reconnect">再接続</string>
+
+<string name="wake_waking">%1$sを起動中…</string>
+
+<string name="wake_timeout_title">%1$sはまだ起動していません</string>
+
+<string name="wake_timeout_text">以下を確認してください：\n• BIOS/UEFIおよびWindowsのネットワーク アダプター設定（電源の管理とマジック パケットによるウェイクアップ）で、Wake-on-LANが有効になっていること。\n• %1$s がシャットダウンされていた場合は、有線LAN（イーサネット）に接続されていること（シャットダウン状態からのWi-Fiによるウェイクアップはほとんど機能しません）。\n• このスマートフォンが %1$s と同じネットワークに接続されていること。</string>
+
+<string name="wake_not_ready">このスマートフォンがネットワークアドレスを認識できるよう、一度だけ%1$sに接続してください。</string>
+
+<string name="pc_locked">%1$s はロックされています。</string>
+
+<string name="pc_sleeping">%1$s がスリープします。</string>
+
+<string name="pc_hibernating">%1$s は休止状態です。</string>
+
+<string name="pc_shutting_down">%1$s をシャットダウンしています。</string>
+
+<string name="pc_actions_off">%1$s では、このスマートフォンのロックとスリープがオフになっています。</string>
+
+<string name="channel_connection">接続</string>
+
+<string name="channel_ringing">スマートフォンを探す</string>
+
+<string name="notification_connected_to">%1$sに接続済み</string>
+
+<plurals name="notification_connected_pcs">
+        <item quantity="other">%1$d台のPCに接続済み</item>
+    </plurals>
+
+<string name="notification_waiting">PCを待機中</string>
+
+<string name="notification_usb_only">USBのみ: ケーブルを待機中</string>
+
+<string name="notification_waiting_network">PC に接続するため Wi-Fi を待っています</string>
+
+<string name="notification_stopped_looking">PC を探すのをやめました。Nectar Control を開くと再び探します</string>
+
+<string name="notification_unknown_network">このネットワークでは PC を探していません</string>
+
+<string name="notification_not_paired">まだPCとペアリングされていません</string>
+
+<string name="action_remote_pc">PCの操作</string>
+
+<string name="action_back">戻る</string>
+
+<string name="settings_remote">PCを操作する</string>
+
+<string name="settings_volume_keys_control_pc">音量ボタンでPCを操作</string>
+
+<string name="settings_hide_from_recents">最近使ったアプリから隠す</string>
+
+<string name="settings_touchpad_sensitivity">タッチパッドの速度</string>
+
+<string name="remote_mode_touchpad">タッチパッド</string>
+
+<string name="remote_mode_air">エアマウス</string>
+
+<string name="remote_mode_presentation">プレゼンテーション</string>
+
+<string name="remote_touchpad_hint">ドラッグで移動 · タップでクリック · 2本指で右クリックまたはスクロール · ダブルタップ＆ホールドでドラッグ</string>
+
+<string name="remote_air_hold">長押しして %1$s を操作</string>
+
+<string name="remote_air_active">%1$s 上を移動中 · スマートフォンを傾けるかタップしてクリック</string>
+
+<string name="remote_air_hint">パッドを押したままスマートフォンを傾けてポインターを動かします · パッドをタップしてクリックします · 2 本の指でドラッグしてスクロールします</string>
+
+<string name="gamepad_open">ゲームパッド</string>
+
+<string name="gamepad_title">%1$s 用ゲームパッド</string>
+
+<string name="gamepad_close">閉じる</string>
+
+<string name="gamepad_retry">再試行</string>
+
+<string name="gamepad_connecting">%1$s にコントローラーを接続しています…</string>
+
+<string name="gamepad_offline">%1$s はオフラインです</string>
+
+<string name="gamepad_failed">%1$s にコントローラーを接続できませんでした</string>
+
+<string name="gamepad_driver_title">%1$s にはコントローラー ドライバーが必要です</string>
+
+<string name="gamepad_driver_text">%1$s に ViGEmBus をインストールしてから、もう一度お試しください。ゲームからは Xbox コントローラーとして認識されます。</string>
+
+<string name="remote_air_no_gyro_title">このスマートフォンにはジャイロセンサーが搭載されていません</string>
+
+<string name="remote_air_no_gyro_text">エアマウスはジャイロセンサーを使用して、スマートフォンの傾きに追従します。代わりにタッチパッドモードをご利用ください。</string>
+
+<string name="remote_left_click">左</string>
+
+<string name="remote_right_click">右</string>
+
+<string name="remote_middle_click">中ボタン</string>
+
+<string name="remote_keyboard">キーボード</string>
+
+<string name="remote_more_controls">その他</string>
+
+<string name="remote_touchpad_only">タッチパッドのみ</string>
+
+<string name="remote_type_placeholder">%1$sに入力…</string>
+
+<string name="remote_dictate">音声入力</string>
+
+<string name="remote_dictate_stop">停止</string>
+
+<string name="remote_dictate_hint">「音声入力」をタップまたは長押しして、%1$s に話しかけます</string>
+
+<string name="remote_dictate_listening">%1$s 向けに聞き取り中…</string>
+
+<string name="remote_dictate_typing">%1$sで入力中…</string>
+
+<string name="remote_dictate_typed">%1$s に入力：「%2$s」</string>
+
+<string name="remote_dictate_no_recognizer">このスマートフォンには音声認識が搭載されていません。</string>
+
+<string name="remote_dictate_no_speech">何も検出されませんでした。「音声入力」をタップまたは長押しして、もう一度お試しください。</string>
+
+<string name="remote_dictate_error">音声認識を完了できませんでした。「音声入力」をタップまたは長押しして、もう一度お試しください。</string>
+
+<string name="remote_dictate_permission_needed">Nectar Controlが%1$sに音声入力を行うには、マイクへのアクセス権限が必要です。</string>
+
+<string name="remote_denied_title">%1$sの操作を許可する</string>
+
+<string name="remote_denied_text">%1$s では、Nectar Control のプロンプトまたは「設定」 › 「デバイス」で、このスマートフォンからの操作を許可してください。</string>
+
+<string name="remote_offline_text">%1$sは現在接続されていません。</string>
+
+<string name="remote_unsupported_text">このスマートフォンから操作するには、%1$sでNectar Controlを更新してください。</string>
+
+<string name="remote_slide_next">次のスライド</string>
+
+<string name="remote_slide_prev">前へ</string>
+
+<string name="remote_slide_start">スライド開始</string>
+
+<string name="remote_slide_stop">スライド終了</string>
+
+<string name="remote_slide_black">黒い画面</string>
+
+<string name="remote_laser_hold">長押しでレーザーポインター</string>
+
+<string name="remote_laser_active">%1$s のレーザー · スマートフォンを傾けるか、ここをドラッグしてください</string>
+
+<string name="remote_volume_hint">この画面が開いている間は、音量ボタンでスライドも切り替わります。</string>
+
+<string name="remote_mode_screen">画面</string>
+
+<string name="pc_mirror_connecting">%1$sに接続中…</string>
+
+<string name="pc_mirror_capture_failed">画面共有に失敗しました。PCのロックを解除し、共有権限を確認してもう一度お試しください。</string>
+
+<string name="pc_mirror_fullscreen">全画面表示</string>
+
+<string name="pc_mirror_exit_fullscreen">全画面表示を終了</string>
+
+<string name="pc_mirror_right_click">右クリック</string>
+
+<string name="pc_mirror_task_view">タスクビュー</string>
+
+<string name="pc_mirror_keyboard">キーボード</string>
+
+<string name="pc_mirror_hide_keyboard">キーを非表示にする</string>
+
+<string name="pc_mirror_enter">Enter</string>
+
+<string name="pc_mirror_backspace">Backspace</string>
+
+<string name="pc_mirror_quality_720p">720p</string>
+
+<string name="pc_mirror_quality_1080p">1080p</string>
+
+<string name="pc_mirror_quality_desc">ストリーミング画質: %1$s</string>
+
+<string name="pc_mirror_viewport_desc">%1$s の画面</string>
+
+<string name="channel_unlock_requests">PC のロック解除</string>
+
+<string name="unlock_enroll_title">このスマートフォンで %1$s のロックを解除できるようにしますか？</string>
+
+<string name="unlock_enroll_text">今後は指紋で %1$s のロックを解除できます。毎回指紋が必要です。</string>
+
+<string name="linux_unlock_enroll_text">承認後、両方のデバイスに表示される Linux ロック解除キーのフィンガープリントを照合してください。</string>
+
+<string name="linux_unlock_key_fingerprint">Linux ロック解除キーのフィンガープリント</string>
+
+<string name="linux_unlock_confirm_fingerprint">PC で確定する前に、%1$s（%2$s）の SHA-256 フィンガープリントが PC の表示と一致することを確認してください。\n\n%3$s</string>
+
+<string name="unlock_request_title">%1$s のロックを解除しますか？</string>
+
+<string name="unlock_request_text">ユーザー: %1$s</string>
+
+<string name="unlock_prompt_text">今この PC の前にいる場合のみ確認してください。</string>
+
+<string name="unlock_pc_toggle">指紋でこの PC のロックを解除</string>
+
+<string name="error_not_connected">現在、PCは接続されていません。</string>
+
+<string name="error_not_paired">そのPCはもうペアリングされていません。</string>
+
+<string name="error_timed_out">PCから時間内に応答がありませんでした。</string>
+
+<string name="error_unsupported">PC側のアプリはまだ対応していません。</string>
+
+<string name="error_generic">問題が発生しました。</string>
+
+<string name="settings_home_card_color">ホームカードの色</string>
+
+<string name="settings_amoled">純黒（AMOLED）</string>
+
+<string name="deck_default_switch_window">ウィンドウを切り替える</string>
+
+<string name="remote_key_ctrl">Ctrl</string>
+
+<string name="remote_key_alt">Alt</string>
+
+<string name="remote_key_shift">Shift</string>
+
+<string name="remote_key_win">Win</string>
+
+<string name="remote_key_esc">Esc</string>
+
+<string name="remote_key_esc_desc">Escape</string>
+
+<string name="remote_key_tab">Tab</string>
+
+<string name="remote_key_left_desc">左矢印</string>
+
+<string name="remote_key_up_desc">上矢印</string>
+
+<string name="remote_key_down_desc">下矢印</string>
+
+<string name="remote_key_right_desc">右矢印</string>
+
+<string name="remote_key_home">Home</string>
+
+<string name="remote_key_end">End</string>
+
+<string name="remote_key_del">Del</string>
+
+<string name="remote_key_del_desc">削除</string>
+
+<string name="remote_key_copy">コピー</string>
+
+<string name="remote_key_paste">貼り付け</string>
+
+<string name="remote_key_undo">元に戻す</string>
+
+<string name="companion_wake_title">PCが近くにあるときに起動（コンパニオン デバイス）</string>
+
+<string name="send_queue_full">送信キューがいっぱいです。クリアするか、保留中の項目の処理が終わるまでお待ちください。</string>
+
+<string name="walkthrough_step_progress">ステップ %1$d / %2$d</string>
+
+<string name="walkthrough_action_skip">セットアップをスキップ</string>
+
+<string name="walkthrough_action_get_started">はじめに</string>
+
+<string name="walkthrough_action_done">完了</string>
+
+<string name="walkthrough_welcome_title">スマートフォンとPCを連携させる</string>
+
+<string name="walkthrough_welcome_subtitle">通知、通話、メッセージ、ファイル、クリップボード、カメラ、画面をPCと共有します。</string>
+
+<string name="walkthrough_welcome_tls_title">エンドツーエンド暗号化（TLS 1.3）</string>
+
+<string name="walkthrough_welcome_tls_body">すべての接続では、相互に検証済みのデバイス証明書が使用されます。</string>
+
+<string name="walkthrough_welcome_lan_title">Wi-Fi、イーサネット、またはUSBで直接接続</string>
+
+<string name="walkthrough_welcome_lan_body">通信はご自身のネットワーク経由で行われます。リレーは、モバイルデータ通信での接続がオンになっている場合にのみ使用されます。</string>
+
+<string name="walkthrough_welcome_local_title">アカウントやクラウドストレージなし</string>
+
+<string name="walkthrough_welcome_local_body">デバイスのキーは、Windows DPAPIおよびAndroid Keystoreによって保護されています。</string>
+
+<string name="walkthrough_permissions_title">権限</string>
+
+<string name="walkthrough_permissions_subtitle">使用する権限のみを付与してください。許可内容は、後で「設定」から変更できます。</string>
+
+<string name="walkthrough_permissions_granted_badge">%2$d のうち %1$d が付与済み</string>
+
+<string name="walkthrough_perm_action_grant">付与</string>
+
+<string name="walkthrough_perm_notif_title">通知</string>
+
+<string name="walkthrough_perm_notif_does">スマートフォンでの通知を確認・非表示にしたり返信したりできるほか、PCでメディアを操作できます。</string>
+
+<string name="walkthrough_perm_battery_title">バッテリーの制限なし</string>
+
+<string name="walkthrough_pair_title">PCとペアリングする</string>
+
+<string name="walkthrough_pair_subtitle">PCでNectar Controlを開いてください。QRコードをスキャンするか、以下からPCを選択してください。</string>
+
+<string name="walkthrough_pair_ready_title">ペアリング済みのPC</string>
+
+<string name="walkthrough_pair_device_online">%1$s · 接続済み</string>
+
+<string name="walkthrough_pair_device_offline">%1$s · オフライン</string>
+
+<string name="walkthrough_pair_scan_qr">QRコードをスキャン</string>
+
+<string name="walkthrough_pair_hide_qr">QRコードスキャナーを非表示にする</string>
+
+<string name="walkthrough_pair_nearby_heading">近くのPC</string>
+
+<string name="walkthrough_pair_usb_hint">USB デバッグを有効にした状態でUSBケーブルを接続すると、自動的にペアリングされます。</string>
+
+<string name="guide_away_title">モバイルデータ通信で接続</string>
+
+<string name="pair_link_title">%1$sとペアリングしますか？</string>
+
+<string name="pair_link_body">ペアリング用リンクが開きました。このデバイスのコードをスキャンしたか、ご自身で開いた場合のみペアリングしてください。ペアリング済みのデバイスは、このスマートフォンの通知やメッセージを受信できます。</string>
+
+<string name="pair_link_confirm">ペアリング</string>
+
+<string name="pair_link_cancel">キャンセル</string>
+
+<string name="pair_link_unknown_pc">このデバイス</string>
+
+<string name="home_no_pc_body">WindowsまたはLinux PCでNectar Controlを開き、QRコードまたはローカル検出でペアリングするか、セットアップガイドを再度開いてください。</string>
+
+<string name="settings_theme_artwork_color">メディアアートワークの色</string>
+
+<string name="device_name_in_profile">%1$s (%2$s)</string>
+
+<string name="profile_work">仕事用</string>
+
+<string name="profile_other">2つ目のプロファイル</string>
+
+<string name="relay_settings_title">Irohリレーサーバー</string>
+
+<string name="pc_mirror_screen">画面 %1$d</string>
+
+<string name="pc_mirror_screen_desc">%2$d 台中 %1$d 台目の画面を表示中。タップで次の画面へ。</string>
+
+<string name="community_title">コミュニティ</string>
+
+<string name="community_discord_title">Discord</string>
+
+<string name="community_x_title">𝕏</string>
+
+<string name="community_github_title">GitHub</string>
+
+<string name="remote_unsupported_device_text">このスマートフォンから操作するには、%1$s で Elevated をオンにしてください。</string>
+
+<string name="settings_own_name">このスマートフォンの名前</string>
+</resources>

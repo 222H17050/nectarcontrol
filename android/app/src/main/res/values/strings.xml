@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+<string name="app_name">Nectar Control</string>
+
+<string name="pair_title">Pair with your PC</string>
+
+<string name="pair_show_title">Pair a phone or tablet</string>
+
+<string name="pair_show_hint">On your other phone or tablet, open Nectar Control, tap Pair, and scan this code.</string>
+
+<string name="pair_show_qr_desc">Pairing code for another phone or tablet</string>
+
+<string name="action_show_code">Pair a phone or tablet instead</string>
+
+<string name="pair_scan_hint">On your PC, open Nectar Control. Point the camera at the code it shows. Another phone or tablet shows its code under Pair a phone or tablet.</string>
+
+<string name="pair_nearby_title">Pair nearby</string>
+
+<string name="pair_nearby_hint">On your PC, open Nectar Control and keep its pairing screen open. It shows up here.</string>
+
+<string name="pair_looking">Looking for PCs…</string>
+
+<string name="pair_joining">Pairing…</string>
+
+<string name="pair_connecting">Connecting to %1$s…</string>
+
+<string name="pair_waiting">Waiting for %1$s…</string>
+
+<string name="pair_check_code">Check the code</string>
+
+<string name="pair_compare_hint">Make sure %1$s shows the same code. This keeps anyone else from pairing in between.</string>
+
+<string name="pair_done_title">Paired</string>
+
+<string name="pair_done">%1$s is paired with this phone.</string>
+
+<string name="pair_failed_title">Pairing didn\'t work</string>
+
+<string name="pair_failed_rejected">The codes didn\'t match, so nothing was paired.</string>
+
+<string name="pair_failed_declined">Pairing was declined on one of the devices.</string>
+
+<string name="pair_failed_expired">The code expired. Show a new one on your PC.</string>
+
+<string name="pair_failed_unreachable">Couldn\'t reach the PC. Make sure both are on the same network.</string>
+
+<string name="pair_failed_not_pairing">The other device isn\'t ready to pair. Open its pairing screen, then try again.</string>
+
+<string name="pair_failed_other">That isn\'t a Nectar Control pairing code, or something went wrong.</string>
+
+<string name="your_pc">your PC</string>
+
+<string name="camera_permission_needed">Nectar Control needs the camera to scan the pairing code. Nothing is recorded.</string>
+
+<string name="ringing_title">%1$s is ringing your phone</string>
+
+<string name="ringing_title_unknown">Your PC is ringing your phone</string>
+
+<string name="settings_title">Settings</string>
+
+<string name="settings_search">Search settings</string>
+
+<string name="settings_search_none">No setting matches that.</string>
+
+<string name="settings_appearance">Appearance</string>
+
+<string name="settings_theme">Theme</string>
+
+<string name="settings_mode">Mode</string>
+
+<string name="settings_language">Language</string>
+
+<string name="settings_dynamic_color">Colors from wallpaper</string>
+
+<string name="settings_devices">PCs</string>
+
+<string name="settings_about">About</string>
+
+<string name="channel_pc_media">Media on your PC</string>
+
+<string name="media_on">%1$s on %2$s</string>
+
+<string name="media_play">Play</string>
+
+<string name="media_pause">Pause</string>
+
+<string name="media_next">Next</string>
+
+<string name="media_previous">Previous</string>
+
+<string name="settings_control">Control from your PC</string>
+
+<string name="action_stop">Stop</string>
+
+<string name="action_close_all">Close all</string>
+
+<string name="background_title">Stay reachable in the background</string>
+
+<string name="background_text">Android is pausing Nectar Control to save battery, so your PC can\'t reach it. Let it run in the background.</string>
+
+<string name="settings_background_title">Background &amp; battery</string>
+
+<string name="settings_run_in_background">Run in the background</string>
+
+<string name="battery_open_oem_settings">Battery settings</string>
+
+<string name="battery_guide_samsung">On Samsung: open App info › Battery › select Unrestricted, and in Device care › Battery › Background usage limits make sure Nectar Control is never put to sleep.</string>
+
+<string name="battery_guide_xiaomi">On Xiaomi / HyperOS / MIUI: turn on Autostart for Nectar Control, and in App info › Battery saver select No restrictions.</string>
+
+<string name="battery_guide_oneplus">On OnePlus / OxygenOS: open App info › Battery usage › turn on Allow background activity and Allow auto-launch.</string>
+
+<string name="battery_guide_oppo_realme">On Oppo / Realme: open App info › Battery usage › turn on Allow background activity and Allow auto-launch.</string>
+
+<string name="battery_guide_vivo">On Vivo / Funtouch / OriginOS: open App info › Battery › select Unrestricted (High background power usage) and allow Autostart.</string>
+
+<string name="battery_guide_huawei">On Huawei / Honor: open App launch (Phone Manager) › turn off Manage automatically for Nectar Control and keep Auto-launch, Secondary launch, and Run in background on.</string>
+
+<string name="battery_guide_pixel">On Pixel: open App info › App battery usage › tap Allow background usage and select Unrestricted.</string>
+
+<string name="theme_hive">Hive</string>
+
+<string name="support_title">Support Nectar Control</string>
+
+<string name="settings_comb_motion">Animated comb</string>
+
+<string name="theme_bloom">Bloom</string>
+
+<string name="theme_graphite">Graphite</string>
+
+<string name="mode_light">Light</string>
+
+<string name="mode_dark">Dark</string>
+
+<string name="core_failed">Nectar Control couldn\'t start: %1$s</string>
+
+<string name="action_pair">Pair</string>
+
+<string name="action_pair_nearby">Pair nearby instead</string>
+
+<string name="action_scan_instead">Scan a code instead</string>
+
+<string name="action_codes_match">Codes match</string>
+
+<string name="action_codes_differ">They don\'t match</string>
+
+<string name="action_try_again">Try again</string>
+
+<string name="action_cancel">Cancel</string>
+
+<string name="action_allow_camera">Allow camera</string>
+
+<string name="action_ring_pc">Ring PC</string>
+
+<string name="action_stop_ringing">Stop ringing</string>
+
+<string name="action_stop_service">Turn off</string>
+
+<string name="action_unpair">Unpair</string>
+
+<string name="action_pair_new">Pair another PC</string>
+
+<string name="action_refresh">Refresh</string>
+
+<string name="action_unlock_pc">Unlock PC</string>
+
+<string name="pc_unlock_unavailable">Lock the PC, then try again while connected to the same network.</string>
+
+<string name="action_sleep_pc">Sleep</string>
+
+<string name="pc_restart_requested">Restart requested for %1$s.</string>
+
+<string name="action_wake_pc">Wake</string>
+
+<string name="action_disconnect">Disconnect</string>
+
+<string name="action_stop_reconnecting">Stop reconnecting</string>
+
+<string name="action_reconnect">Reconnect</string>
+
+<string name="wake_waking">Waking %1$s…</string>
+
+<string name="wake_timeout_title">%1$s hasn\'t woken up yet</string>
+
+<string name="wake_timeout_text">Check that:\n• Wake-on-LAN is enabled in BIOS/UEFI and in the network adapter\'s settings in Windows (Power Management and Wake on Magic Packet).\n• %1$s is on Ethernet if it was shut down (Wi-Fi wake rarely works from shutdown).\n• This phone is on the same network as %1$s.</string>
+
+<string name="wake_not_ready">Connect to %1$s once so this phone learns its network address.</string>
+
+<string name="pc_locked">%1$s is locked.</string>
+
+<string name="pc_sleeping">%1$s is going to sleep.</string>
+
+<string name="pc_hibernating">%1$s is hibernating.</string>
+
+<string name="pc_shutting_down">%1$s is shutting down.</string>
+
+<string name="pc_actions_off">Locking and sleep are turned off for this phone on %1$s.</string>
+
+<string name="channel_connection">Connection</string>
+
+<string name="channel_ringing">Find my phone</string>
+
+<string name="notification_connected_to">Connected to %1$s</string>
+
+<plurals name="notification_connected_pcs">
+        <item quantity="one">Connected to %1$d PC</item>
+        <item quantity="other">Connected to %1$d PCs</item>
+    </plurals>
+
+<string name="notification_waiting">Waiting for your PC</string>
+
+<string name="notification_usb_only">USB only: waiting for a cable</string>
+
+<string name="notification_waiting_network">Waiting for Wi-Fi to reach your PC</string>
+
+<string name="notification_stopped_looking">Stopped looking for your PC. Open Nectar Control to look again</string>
+
+<string name="notification_unknown_network">Not looking for your PC on this network</string>
+
+<string name="notification_not_paired">Not paired with a PC yet</string>
+
+<string name="action_remote_pc">Control PC</string>
+
+<string name="action_back">Back</string>
+
+<string name="settings_remote">Control your PC</string>
+
+<string name="settings_volume_keys_control_pc">Volume buttons control your PC</string>
+
+<string name="settings_hide_from_recents">Hide from recent apps</string>
+
+<string name="settings_touchpad_sensitivity">Touchpad speed</string>
+
+<string name="remote_mode_touchpad">Touchpad</string>
+
+<string name="remote_mode_air">Air mouse</string>
+
+<string name="remote_mode_presentation">Presentation</string>
+
+<string name="remote_touchpad_hint">Drag to move · Tap to click · Two fingers to right-click or scroll · Double-tap and hold to drag</string>
+
+<string name="remote_air_hold">Hold to aim at %1$s</string>
+
+<string name="remote_air_active">Moving on %1$s · tilt phone or tap to click</string>
+
+<string name="remote_air_hint">Hold the pad and tilt your phone to move the pointer · Tap the pad to click · Drag two fingers to scroll</string>
+
+<string name="gamepad_open">Gamepad</string>
+
+<string name="gamepad_title">Gamepad for %1$s</string>
+
+<string name="gamepad_close">Close</string>
+
+<string name="gamepad_retry">Try again</string>
+
+<string name="gamepad_connecting">Plugging a controller into %1$s…</string>
+
+<string name="gamepad_offline">%1$s is offline</string>
+
+<string name="gamepad_failed">Couldn\'t plug a controller into %1$s</string>
+
+<string name="gamepad_driver_title">%1$s needs a controller driver</string>
+
+<string name="gamepad_driver_text">Install ViGEmBus on %1$s, then try again. Games there will see an Xbox controller.</string>
+
+<string name="remote_air_no_gyro_title">No gyroscope on this phone</string>
+
+<string name="remote_air_no_gyro_text">Air mouse uses a gyroscope to follow how you tilt the phone. Use Touchpad mode instead.</string>
+
+<string name="remote_left_click">Left</string>
+
+<string name="remote_right_click">Right</string>
+
+<string name="remote_middle_click">Middle</string>
+
+<string name="remote_keyboard">Keyboard</string>
+
+<string name="remote_more_controls">More</string>
+
+<string name="remote_touchpad_only">Touchpad only</string>
+
+<string name="remote_type_placeholder">Type on %1$s…</string>
+
+<string name="remote_dictate">Dictate</string>
+
+<string name="remote_dictate_stop">Stop</string>
+
+<string name="remote_dictate_hint">Tap or hold Dictate to speak into %1$s</string>
+
+<string name="remote_dictate_listening">Listening for %1$s…</string>
+
+<string name="remote_dictate_typing">Typing on %1$s…</string>
+
+<string name="remote_dictate_typed">Typed on %1$s: “%2$s”</string>
+
+<string name="remote_dictate_no_recognizer">This phone doesn\'t have speech recognition installed.</string>
+
+<string name="remote_dictate_no_speech">Didn\'t catch anything. Tap or hold Dictate to try again.</string>
+
+<string name="remote_dictate_error">Speech recognition couldn\'t finish. Tap or hold Dictate to try again.</string>
+
+<string name="remote_dictate_permission_needed">Nectar Control needs microphone access to dictate into %1$s.</string>
+
+<string name="remote_denied_title">Allow control on %1$s</string>
+
+<string name="remote_denied_text">On %1$s, allow control from this phone in Nectar Control\'s prompt or in Settings › Devices.</string>
+
+<string name="remote_offline_text">%1$s isn\'t connected right now.</string>
+
+<string name="remote_unsupported_text">Update Nectar Control on %1$s to control it from this phone.</string>
+
+<string name="remote_slide_next">Next slide</string>
+
+<string name="remote_slide_prev">Previous</string>
+
+<string name="remote_slide_start">Start show</string>
+
+<string name="remote_slide_stop">End show</string>
+
+<string name="remote_slide_black">Black screen</string>
+
+<string name="remote_laser_hold">Hold for laser pointer</string>
+
+<string name="remote_laser_active">Laser on %1$s · tilt phone or drag here</string>
+
+<string name="remote_volume_hint">Volume buttons also change slides while this screen is open.</string>
+
+<string name="remote_mode_screen">Screen</string>
+
+<string name="pc_mirror_connecting">Connecting to %1$s…</string>
+
+<string name="pc_mirror_capture_failed">Screen sharing failed. Unlock the PC, check its sharing permissions and try again.</string>
+
+<string name="pc_mirror_fullscreen">Full screen</string>
+
+<string name="pc_mirror_exit_fullscreen">Exit full screen</string>
+
+<string name="pc_mirror_right_click">Right click</string>
+
+<string name="pc_mirror_task_view">Task View</string>
+
+<string name="pc_mirror_keyboard">Keyboard</string>
+
+<string name="pc_mirror_hide_keyboard">Hide keys</string>
+
+<string name="pc_mirror_enter">Enter</string>
+
+<string name="pc_mirror_backspace">Backspace</string>
+
+<string name="pc_mirror_quality_720p">720p</string>
+
+<string name="pc_mirror_quality_1080p">1080p</string>
+
+<string name="pc_mirror_quality_desc">Stream quality: %1$s</string>
+
+<string name="pc_mirror_viewport_desc">%1$s screen</string>
+
+<string name="channel_unlock_requests">Unlocking your PC</string>
+
+<string name="unlock_enroll_title">Let %1$s unlock with this phone?</string>
+
+<string name="unlock_enroll_text">From now on your fingerprint can unlock %1$s. It asks for it every time.</string>
+
+<string name="linux_unlock_enroll_text">After approving, compare the Linux unlock key fingerprint on both devices.</string>
+
+<string name="linux_unlock_key_fingerprint">Linux unlock key fingerprint</string>
+
+<string name="linux_unlock_confirm_fingerprint">Compare this SHA-256 fingerprint for %1$s (%2$s) with the one on your PC before confirming.\n\n%3$s</string>
+
+<string name="unlock_request_title">Unlock %1$s?</string>
+
+<string name="unlock_request_text">As %1$s</string>
+
+<string name="unlock_prompt_text">Only confirm if you\'re at this PC right now.</string>
+
+<string name="unlock_pc_toggle">Unlock this PC with your fingerprint</string>
+
+<string name="error_not_connected">The PC isn\'t connected right now.</string>
+
+<string name="error_not_paired">That PC isn\'t paired anymore.</string>
+
+<string name="error_timed_out">The PC didn\'t answer in time.</string>
+
+<string name="error_unsupported">The PC\'s app doesn\'t support that yet.</string>
+
+<string name="error_generic">Something went wrong.</string>
+
+<string name="settings_home_card_color">Home card color</string>
+
+<string name="settings_amoled">Pure black (AMOLED)</string>
+
+<string name="deck_default_switch_window">Switch window</string>
+
+<string name="remote_key_ctrl">Ctrl</string>
+
+<string name="remote_key_alt">Alt</string>
+
+<string name="remote_key_shift">Shift</string>
+
+<string name="remote_key_win">Win</string>
+
+<string name="remote_key_esc">Esc</string>
+
+<string name="remote_key_esc_desc">Escape</string>
+
+<string name="remote_key_tab">Tab</string>
+
+<string name="remote_key_left_desc">Left arrow</string>
+
+<string name="remote_key_up_desc">Up arrow</string>
+
+<string name="remote_key_down_desc">Down arrow</string>
+
+<string name="remote_key_right_desc">Right arrow</string>
+
+<string name="remote_key_home">Home</string>
+
+<string name="remote_key_end">End</string>
+
+<string name="remote_key_del">Del</string>
+
+<string name="remote_key_del_desc">Delete</string>
+
+<string name="remote_key_copy">Copy</string>
+
+<string name="remote_key_paste">Paste</string>
+
+<string name="remote_key_undo">Undo</string>
+
+<string name="companion_wake_title">Wake when PC is nearby (Companion Device)</string>
+
+<string name="send_queue_full">Send queue is full. Clear or wait for pending items to finish.</string>
+
+<string name="walkthrough_step_progress">Step %1$d of %2$d</string>
+
+<string name="walkthrough_action_skip">Skip setup</string>
+
+<string name="walkthrough_action_get_started">Get started</string>
+
+<string name="walkthrough_action_done">Done</string>
+
+<string name="walkthrough_welcome_title">Link your phone and PC</string>
+
+<string name="walkthrough_welcome_subtitle">Notifications, calls, messages, files, clipboard, camera and screen, shared with your PC.</string>
+
+<string name="walkthrough_welcome_tls_title">End-to-end encrypted (TLS 1.3)</string>
+
+<string name="walkthrough_welcome_tls_body">Every connection uses mutually verified device certificates.</string>
+
+<string name="walkthrough_welcome_lan_title">Direct over Wi-Fi, Ethernet, or USB</string>
+
+<string name="walkthrough_welcome_lan_body">Traffic stays on your network. A relay is used only when Connect over mobile data is on.</string>
+
+<string name="walkthrough_welcome_local_title">No account or cloud storage</string>
+
+<string name="walkthrough_welcome_local_body">Device keys are protected by Windows DPAPI and the Android Keystore.</string>
+
+<string name="walkthrough_permissions_title">Permissions</string>
+
+<string name="walkthrough_permissions_subtitle">Grant only what you use. Change any permission later in Settings.</string>
+
+<string name="walkthrough_permissions_granted_badge">%1$d of %2$d granted</string>
+
+<string name="walkthrough_perm_action_grant">Grant</string>
+
+<string name="walkthrough_perm_notif_title">Notifications</string>
+
+<string name="walkthrough_perm_notif_does">See, dismiss, and reply to phone notifications and control media on your PC.</string>
+
+<string name="walkthrough_perm_battery_title">Unrestricted battery</string>
+
+<string name="walkthrough_pair_title">Pair with your PC</string>
+
+<string name="walkthrough_pair_subtitle">Open Nectar Control on your PC. Scan its QR code or pick your PC below.</string>
+
+<string name="walkthrough_pair_ready_title">Paired PC</string>
+
+<string name="walkthrough_pair_device_online">%1$s · Connected</string>
+
+<string name="walkthrough_pair_device_offline">%1$s · Offline</string>
+
+<string name="walkthrough_pair_scan_qr">Scan QR code</string>
+
+<string name="walkthrough_pair_hide_qr">Hide QR scanner</string>
+
+<string name="walkthrough_pair_nearby_heading">Nearby PCs</string>
+
+<string name="walkthrough_pair_usb_hint">Connect a USB cable with USB debugging enabled to pair automatically.</string>
+
+<string name="guide_away_title">Connect over mobile data</string>
+
+<string name="pair_link_title">Pair with %1$s?</string>
+
+<string name="pair_link_body">A pairing link was opened. Pair only if you just scanned or opened this device\'s code yourself. A paired device can receive this phone\'s notifications and messages.</string>
+
+<string name="pair_link_confirm">Pair</string>
+
+<string name="pair_link_cancel">Cancel</string>
+
+<string name="pair_link_unknown_pc">this device</string>
+
+<string name="home_no_pc_body">Open Nectar Control on your Windows or Linux PC to pair by QR code or local discovery, or reopen the setup walkthrough.</string>
+
+<string name="settings_theme_artwork_color">Media artwork color</string>
+
+<string name="device_name_in_profile">%1$s (%2$s)</string>
+
+<string name="profile_work">Work</string>
+
+<string name="profile_other">Second profile</string>
+
+<string name="relay_settings_title">Iroh relay servers</string>
+
+<string name="pc_mirror_screen">Screen %1$d</string>
+
+<string name="pc_mirror_screen_desc">Showing screen %1$d of %2$d. Tap for the next one.</string>
+
+<string name="community_title">Community</string>
+
+<string name="community_discord_title">Discord</string>
+
+<string name="community_x_title">𝕏</string>
+
+<string name="community_github_title">GitHub</string>
+
+<string name="remote_unsupported_device_text">Turn on Elevated on %1$s to control it from this phone.</string>
+
+<string name="settings_own_name">This phone\'s name</string>
+</resources>

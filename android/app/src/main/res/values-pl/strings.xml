@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+<string name="app_name">Nectar Control</string>
+
+<string name="pair_title">Sparuj z komputerem</string>
+
+<string name="pair_show_title">Sparuj telefon lub tablet</string>
+
+<string name="pair_show_hint">Na drugim telefonie lub tablecie otwórz Nectar Control, dotknij Sparuj i zeskanuj ten kod.</string>
+
+<string name="pair_show_qr_desc">Kod parowania z innym telefonem lub tabletem</string>
+
+<string name="action_show_code">Zamiast tego sparuj telefon lub tablet</string>
+
+<string name="pair_scan_hint">Na komputerze otwórz Nectar Control. Skieruj aparat na wyświetlony kod. Na innym telefonie lub tablecie kod znajdziesz w sekcji Sparuj telefon lub tablet.</string>
+
+<string name="pair_nearby_title">Sparuj z urządzeniem w pobliżu</string>
+
+<string name="pair_nearby_hint">Na komputerze otwórz Nectar Control i pozostaw otwarty ekran parowania. Komputer pojawi się tutaj.</string>
+
+<string name="pair_looking">Szukanie komputerów…</string>
+
+<string name="pair_joining">Parowanie…</string>
+
+<string name="pair_connecting">Łączenie z %1$s…</string>
+
+<string name="pair_waiting">Oczekiwanie na %1$s…</string>
+
+<string name="pair_check_code">Sprawdź kod</string>
+
+<string name="pair_compare_hint">Upewnij się, że na urządzeniu %1$s widnieje ten sam kod. Dzięki temu nikt inny nie połączy się z urządzeniami podczas parowania.</string>
+
+<string name="pair_done_title">Sparowano</string>
+
+<string name="pair_done">Urządzenie %1$s jest sparowane z tym telefonem.</string>
+
+<string name="pair_failed_title">Nie udało się sparować</string>
+
+<string name="pair_failed_rejected">Kody się nie zgadzały, więc urządzenia nie zostały sparowane.</string>
+
+<string name="pair_failed_declined">Parowanie zostało odrzucone na jednym z urządzeń.</string>
+
+<string name="pair_failed_expired">Kod wygasł. Wyświetl nowy kod na komputerze.</string>
+
+<string name="pair_failed_unreachable">Nie udało się połączyć z komputerem. Upewnij się, że oba urządzenia są w tej samej sieci.</string>
+
+<string name="pair_failed_not_pairing">Drugie urządzenie nie jest gotowe do parowania. Otwórz na nim ekran parowania i spróbuj ponownie.</string>
+
+<string name="pair_failed_other">To nie jest kod parowania Nectar Control lub wystąpił błąd.</string>
+
+<string name="your_pc">Twój komputer</string>
+
+<string name="camera_permission_needed">Nectar Control potrzebuje dostępu do aparatu, aby zeskanować kod parowania. Nic nie jest nagrywane.</string>
+
+<string name="ringing_title">%1$s uruchamia dzwonek telefonu</string>
+
+<string name="ringing_title_unknown">Twój komputer uruchamia dzwonek telefonu</string>
+
+<string name="settings_title">Ustawienia</string>
+
+<string name="settings_search">Szukaj w ustawieniach</string>
+
+<string name="settings_search_none">Żadne ustawienie nie pasuje.</string>
+
+<string name="settings_appearance">Wygląd</string>
+
+<string name="settings_theme">Motyw</string>
+
+<string name="settings_mode">Tryb</string>
+
+<string name="settings_language">Język</string>
+
+<string name="settings_dynamic_color">Kolory z tapety</string>
+
+<string name="settings_devices">Komputery</string>
+
+<string name="settings_about">O aplikacji</string>
+
+<string name="channel_pc_media">Multimedia na komputerze</string>
+
+<string name="media_on">%1$s na %2$s</string>
+
+<string name="media_play">Odtwórz</string>
+
+<string name="media_pause">Wstrzymaj</string>
+
+<string name="media_next">Dalej</string>
+
+<string name="media_previous">Poprzedni</string>
+
+<string name="settings_control">Sterowanie z komputera</string>
+
+<string name="action_stop">Zatrzymaj</string>
+
+<string name="action_close_all">Zamknij wszystkie</string>
+
+<string name="background_title">Zachowaj połączenie w tle</string>
+
+<string name="background_text">Android wstrzymuje Nectar Control, aby oszczędzać baterię, więc komputer nie może się z nim połączyć. Zezwól na działanie w tle.</string>
+
+<string name="settings_background_title">Działanie w tle i bateria</string>
+
+<string name="settings_run_in_background">Działaj w tle</string>
+
+<string name="battery_open_oem_settings">Ustawienia baterii</string>
+
+<string name="battery_guide_samsung">Na telefonach Samsung: otwórz Informacje o aplikacji › Bateria › wybierz Bez ograniczeń, a w Pielęgnacja urządzenia › Bateria › Limity użycia w tle upewnij się, że Nectar Control nigdy nie jest usypiany.</string>
+
+<string name="battery_guide_xiaomi">Na telefonach Xiaomi / HyperOS / MIUI: włącz Autostart dla Nectar Control, a w Informacje o aplikacji › Oszczędzanie baterii wybierz Bez ograniczeń.</string>
+
+<string name="battery_guide_oneplus">Na telefonach OnePlus / OxygenOS: otwórz Informacje o aplikacji › Użycie baterii › włącz Zezwalaj na aktywność w tle i Zezwalaj na automatyczne uruchamianie.</string>
+
+<string name="battery_guide_oppo_realme">Na telefonach Oppo / Realme: otwórz Informacje o aplikacji › Użycie baterii › włącz Zezwalaj na aktywność w tle i Zezwalaj na automatyczne uruchamianie.</string>
+
+<string name="battery_guide_vivo">Na telefonach Vivo / Funtouch / OriginOS: otwórz Informacje o aplikacji › Bateria › wybierz Bez ograniczeń (Wysokie zużycie energii w tle) i zezwól na Autostart.</string>
+
+<string name="battery_guide_huawei">Na telefonach Huawei / Honor: otwórz Uruchamianie aplikacji (Menedżer telefonu) › wyłącz Zarządzaj automatycznie dla Nectar Control i pozostaw włączone Automatyczne uruchamianie, Uruchamianie pośrednie i Działanie w tle.</string>
+
+<string name="battery_guide_pixel">Na telefonie Pixel: otwórz Informacje o aplikacji › Użycie baterii przez aplikację › dotknij Zezwalaj na działanie w tle i wybierz Bez ograniczeń.</string>
+
+<string name="theme_hive">Ul</string>
+
+<string name="support_title">Wesprzyj Nectar Control</string>
+
+<string name="settings_comb_motion">Animowany plaster miodu</string>
+
+<string name="theme_bloom">Rozkwit</string>
+
+<string name="theme_graphite">Grafit</string>
+
+<string name="mode_light">Jasny</string>
+
+<string name="mode_dark">Ciemny</string>
+
+<string name="core_failed">Nie udało się uruchomić Nectar Control: %1$s</string>
+
+<string name="action_pair">Sparuj</string>
+
+<string name="action_pair_nearby">Zamiast tego sparuj urządzenie w pobliżu</string>
+
+<string name="action_scan_instead">Zamiast tego zeskanuj kod</string>
+
+<string name="action_codes_match">Kody są zgodne</string>
+
+<string name="action_codes_differ">Kody się różnią</string>
+
+<string name="action_try_again">Spróbuj ponownie</string>
+
+<string name="action_cancel">Anuluj</string>
+
+<string name="action_allow_camera">Zezwól na dostęp do aparatu</string>
+
+<string name="action_ring_pc">Włącz dzwonek na komputerze</string>
+
+<string name="action_stop_ringing">Wyłącz dzwonek</string>
+
+<string name="action_stop_service">Wyłącz</string>
+
+<string name="action_unpair">Usuń parowanie</string>
+
+<string name="action_pair_new">Sparuj inny komputer</string>
+
+<string name="action_refresh">Odśwież</string>
+
+<string name="action_unlock_pc">Odblokuj komputer</string>
+
+<string name="pc_unlock_unavailable">Zablokuj komputer i spróbuj ponownie, gdy oba urządzenia będą połączone z tą samą siecią.</string>
+
+<string name="action_sleep_pc">Uśpij</string>
+
+<string name="pc_restart_requested">Wysłano żądanie ponownego uruchomienia %1$s.</string>
+
+<string name="action_wake_pc">Wybudź</string>
+
+<string name="action_disconnect">Rozłącz</string>
+
+<string name="action_stop_reconnecting">Przerwij ponowne łączenie</string>
+
+<string name="action_reconnect">Połącz ponownie</string>
+
+<string name="wake_waking">Wybudzanie %1$s…</string>
+
+<string name="wake_timeout_title">%1$s jeszcze się nie wybudził</string>
+
+<string name="wake_timeout_text">Sprawdź, czy:\n• Funkcja Wake-on-LAN jest włączona w BIOS/UEFI oraz w ustawieniach karty sieciowej w systemie Windows (Zarządzanie energią i Wake on Magic Packet).\n• %1$s ma połączenie przez Ethernet, jeśli był wyłączony (wybudzanie przez Wi-Fi rzadko działa po wyłączeniu).\n• Ten telefon jest w tej samej sieci co %1$s.</string>
+
+<string name="wake_not_ready">Połącz się raz z %1$s, aby telefon zapamiętał adres sieciowy komputera.</string>
+
+<string name="pc_locked">%1$s jest zablokowany.</string>
+
+<string name="pc_sleeping">%1$s przechodzi w stan uśpienia.</string>
+
+<string name="pc_hibernating">%1$s przechodzi w stan hibernacji.</string>
+
+<string name="pc_shutting_down">%1$s wyłącza się.</string>
+
+<string name="pc_actions_off">Blokowanie i usypianie są wyłączone dla tego telefonu na %1$s.</string>
+
+<string name="channel_connection">Połączenie</string>
+
+<string name="channel_ringing">Znajdź mój telefon</string>
+
+<string name="notification_connected_to">Połączono z %1$s</string>
+
+<plurals name="notification_connected_pcs">
+        <item quantity="one">Połączono z %1$d komputerem</item>
+        <item quantity="few">Połączono z %1$d komputerami</item>
+        <item quantity="many">Połączono z %1$d komputerami</item>
+        <item quantity="other">Połączono z %1$d komputerami</item>
+    </plurals>
+
+<string name="notification_waiting">Oczekiwanie na komputer</string>
+
+<string name="notification_usb_only">Tylko USB: oczekiwanie na kabel</string>
+
+<string name="notification_waiting_network">Czekam na Wi-Fi, by połączyć się z komputerem</string>
+
+<string name="notification_stopped_looking">Przestano szukać komputera. Otwórz Nectar Control, by szukać ponownie</string>
+
+<string name="notification_unknown_network">Nie szuka komputera w tej sieci</string>
+
+<string name="notification_not_paired">Jeszcze nie sparowano z komputerem</string>
+
+<string name="action_remote_pc">Steruj komputerem</string>
+
+<string name="action_back">Wróć</string>
+
+<string name="settings_remote">Sterowanie komputerem</string>
+
+<string name="settings_volume_keys_control_pc">Przyciski głośności sterują komputerem</string>
+
+<string name="settings_hide_from_recents">Ukryj na liście ostatnich aplikacji</string>
+
+<string name="settings_touchpad_sensitivity">Szybkość touchpada</string>
+
+<string name="remote_mode_touchpad">Touchpad</string>
+
+<string name="remote_mode_air">Mysz powietrzna</string>
+
+<string name="remote_mode_presentation">Prezentacja</string>
+
+<string name="remote_touchpad_hint">Przesuń palcem, aby poruszyć wskaźnikiem · Dotknij, aby kliknąć · Użyj dwóch palców, aby kliknąć prawym przyciskiem lub przewinąć · Dotknij dwukrotnie i przytrzymaj, aby przeciągnąć</string>
+
+<string name="remote_air_hold">Przytrzymaj, aby sterować wskaźnikiem na %1$s</string>
+
+<string name="remote_air_active">Sterowanie wskaźnikiem na %1$s · przechyl telefon lub dotknij, aby kliknąć</string>
+
+<string name="remote_air_hint">Przytrzymaj pole sterowania i przechyl telefon, aby poruszyć wskaźnikiem · Dotknij pola, aby kliknąć · Przeciągnij dwoma palcami, aby przewijać</string>
+
+<string name="gamepad_open">Gamepad</string>
+
+<string name="gamepad_title">Gamepad dla %1$s</string>
+
+<string name="gamepad_close">Zamknij</string>
+
+<string name="gamepad_retry">Spróbuj ponownie</string>
+
+<string name="gamepad_connecting">Podłączanie kontrolera do %1$s…</string>
+
+<string name="gamepad_offline">%1$s jest offline</string>
+
+<string name="gamepad_failed">Nie udało się podłączyć kontrolera do %1$s</string>
+
+<string name="gamepad_driver_title">%1$s potrzebuje sterownika kontrolera</string>
+
+<string name="gamepad_driver_text">Zainstaluj ViGEmBus na %1$s i spróbuj ponownie. Gry zobaczą kontroler Xbox.</string>
+
+<string name="remote_air_no_gyro_title">Ten telefon nie ma żyroskopu</string>
+
+<string name="remote_air_no_gyro_text">Mysz powietrzna korzysta z żyroskopu, aby śledzić przechylenie telefonu. Zamiast tego użyj trybu touchpada.</string>
+
+<string name="remote_left_click">Lewy</string>
+
+<string name="remote_right_click">Prawy</string>
+
+<string name="remote_middle_click">Środkowy</string>
+
+<string name="remote_keyboard">Klawiatura</string>
+
+<string name="remote_more_controls">Więcej</string>
+
+<string name="remote_touchpad_only">Tylko touchpad</string>
+
+<string name="remote_type_placeholder">Wpisz tekst na %1$s…</string>
+
+<string name="remote_dictate">Dyktuj</string>
+
+<string name="remote_dictate_stop">Zatrzymaj</string>
+
+<string name="remote_dictate_hint">Dotknij lub przytrzymaj przycisk Dyktuj, aby dyktować tekst na %1$s</string>
+
+<string name="remote_dictate_listening">Nasłuchiwanie dla %1$s…</string>
+
+<string name="remote_dictate_typing">Wpisywanie na %1$s…</string>
+
+<string name="remote_dictate_typed">Wpisano na %1$s: „%2$s”</string>
+
+<string name="remote_dictate_no_recognizer">Na tym telefonie nie zainstalowano funkcji rozpoznawania mowy.</string>
+
+<string name="remote_dictate_no_speech">Nie rozpoznano mowy. Dotknij lub przytrzymaj przycisk Dyktuj, aby spróbować ponownie.</string>
+
+<string name="remote_dictate_error">Nie udało się dokończyć rozpoznawania mowy. Dotknij lub przytrzymaj przycisk Dyktuj, aby spróbować ponownie.</string>
+
+<string name="remote_dictate_permission_needed">Nectar Control potrzebuje dostępu do mikrofonu telefonu, aby dyktować tekst na %1$s.</string>
+
+<string name="remote_denied_title">Zezwól na sterowanie na %1$s</string>
+
+<string name="remote_denied_text">Na %1$s zezwól na sterowanie z tego telefonu w oknie Nectar Control lub w Ustawienia › Urządzenia.</string>
+
+<string name="remote_offline_text">%1$s nie jest teraz połączony.</string>
+
+<string name="remote_unsupported_text">Zaktualizuj Nectar Control na %1$s, aby sterować nim z tego telefonu.</string>
+
+<string name="remote_slide_next">Następny slajd</string>
+
+<string name="remote_slide_prev">Poprzedni</string>
+
+<string name="remote_slide_start">Rozpocznij pokaz</string>
+
+<string name="remote_slide_stop">Zakończ pokaz</string>
+
+<string name="remote_slide_black">Czarny ekran</string>
+
+<string name="remote_laser_hold">Przytrzymaj, aby użyć wskaźnika laserowego</string>
+
+<string name="remote_laser_active">Wskaźnik laserowy na %1$s · przechyl telefon lub przesuń tutaj palcem</string>
+
+<string name="remote_volume_hint">Gdy ten ekran jest otwarty, przyciski głośności również zmieniają slajdy.</string>
+
+<string name="remote_mode_screen">Ekran</string>
+
+<string name="pc_mirror_connecting">Łączenie z %1$s…</string>
+
+<string name="pc_mirror_capture_failed">Nie udało się udostępnić ekranu. Odblokuj komputer, sprawdź uprawnienia do udostępniania i spróbuj ponownie.</string>
+
+<string name="pc_mirror_fullscreen">Pełny ekran</string>
+
+<string name="pc_mirror_exit_fullscreen">Wyjdź z pełnego ekranu</string>
+
+<string name="pc_mirror_right_click">Kliknięcie prawym przyciskiem</string>
+
+<string name="pc_mirror_task_view">Widok zadań</string>
+
+<string name="pc_mirror_keyboard">Klawiatura</string>
+
+<string name="pc_mirror_hide_keyboard">Ukryj klawisze</string>
+
+<string name="pc_mirror_enter">Enter</string>
+
+<string name="pc_mirror_backspace">Backspace</string>
+
+<string name="pc_mirror_quality_720p">720p</string>
+
+<string name="pc_mirror_quality_1080p">1080p</string>
+
+<string name="pc_mirror_quality_desc">Jakość transmisji: %1$s</string>
+
+<string name="pc_mirror_viewport_desc">Ekran %1$s</string>
+
+<string name="channel_unlock_requests">Odblokowywanie komputera</string>
+
+<string name="unlock_enroll_title">Pozwolić odblokowywać %1$s tym telefonem?</string>
+
+<string name="unlock_enroll_text">Od teraz odcisk palca może odblokować %1$s. Za każdym razem trzeba go potwierdzić.</string>
+
+<string name="linux_unlock_enroll_text">Po zatwierdzeniu porównaj odcisk klucza odblokowywania Linuksa na obu urządzeniach.</string>
+
+<string name="linux_unlock_key_fingerprint">Odcisk klucza odblokowywania Linuksa</string>
+
+<string name="linux_unlock_confirm_fingerprint">Przed potwierdzeniem porównaj ten odcisk SHA-256 dla %1$s (%2$s) z odciskiem wyświetlonym na komputerze.\n\n%3$s</string>
+
+<string name="unlock_request_title">Odblokować %1$s?</string>
+
+<string name="unlock_request_text">Jako %1$s</string>
+
+<string name="unlock_prompt_text">Potwierdź tylko, jeśli jesteś teraz przy tym komputerze.</string>
+
+<string name="unlock_pc_toggle">Odblokowuj ten komputer odciskiem palca</string>
+
+<string name="error_not_connected">Komputer nie jest teraz połączony.</string>
+
+<string name="error_not_paired">Ten komputer nie jest już sparowany.</string>
+
+<string name="error_timed_out">Komputer nie odpowiedział na czas.</string>
+
+<string name="error_unsupported">Aplikacja na komputerze jeszcze tego nie obsługuje.</string>
+
+<string name="error_generic">Coś poszło nie tak.</string>
+
+<string name="settings_home_card_color">Kolor karty na ekranie głównym</string>
+
+<string name="settings_amoled">Czysta czerń (AMOLED)</string>
+
+<string name="deck_default_switch_window">Przełącz okno</string>
+
+<string name="remote_key_ctrl">Ctrl</string>
+
+<string name="remote_key_alt">Alt</string>
+
+<string name="remote_key_shift">Shift</string>
+
+<string name="remote_key_win">Win</string>
+
+<string name="remote_key_esc">Esc</string>
+
+<string name="remote_key_esc_desc">Escape</string>
+
+<string name="remote_key_tab">Tab</string>
+
+<string name="remote_key_left_desc">Strzałka w lewo</string>
+
+<string name="remote_key_up_desc">Strzałka w górę</string>
+
+<string name="remote_key_down_desc">Strzałka w dół</string>
+
+<string name="remote_key_right_desc">Strzałka w prawo</string>
+
+<string name="remote_key_home">Home</string>
+
+<string name="remote_key_end">End</string>
+
+<string name="remote_key_del">Del</string>
+
+<string name="remote_key_del_desc">Usuń</string>
+
+<string name="remote_key_copy">Kopiuj</string>
+
+<string name="remote_key_paste">Wklej</string>
+
+<string name="remote_key_undo">Cofnij</string>
+
+<string name="companion_wake_title">Wybudzaj aplikację, gdy komputer jest w pobliżu (urządzenie towarzyszące)</string>
+
+<string name="send_queue_full">Kolejka wysyłania jest pełna. Wyczyść ją lub poczekaj na zakończenie wysyłania oczekujących elementów.</string>
+
+<string name="walkthrough_step_progress">Krok %1$d z %2$d</string>
+
+<string name="walkthrough_action_skip">Pomiń konfigurację</string>
+
+<string name="walkthrough_action_get_started">Rozpocznij</string>
+
+<string name="walkthrough_action_done">Gotowe</string>
+
+<string name="walkthrough_welcome_title">Połącz telefon z komputerem</string>
+
+<string name="walkthrough_welcome_subtitle">Powiadomienia, rozmowy, wiadomości, pliki, schowek, kamera telefonu i ekran — dostępne na komputerze.</string>
+
+<string name="walkthrough_welcome_tls_title">Szyfrowanie od końca do końca (TLS 1.3)</string>
+
+<string name="walkthrough_welcome_tls_body">Każde połączenie korzysta z wzajemnie weryfikowanych certyfikatów urządzeń.</string>
+
+<string name="walkthrough_welcome_lan_title">Bezpośrednio przez Wi-Fi, Ethernet lub USB</string>
+
+<string name="walkthrough_welcome_lan_body">Dane pozostają w Twojej sieci. Serwer pośredniczący jest używany tylko po włączeniu opcji „Łącz przez dane komórkowe”.</string>
+
+<string name="walkthrough_welcome_local_title">Bez konta i przechowywania w chmurze</string>
+
+<string name="walkthrough_welcome_local_body">Klucze urządzeń są chronione przez DPAPI w systemie Windows i Keystore w systemie Android.</string>
+
+<string name="walkthrough_permissions_title">Uprawnienia</string>
+
+<string name="walkthrough_permissions_subtitle">Przyznaj tylko te uprawnienia, których potrzebujesz. Każde z nich możesz później zmienić w ustawieniach.</string>
+
+<string name="walkthrough_permissions_granted_badge">Przyznano %1$d z %2$d</string>
+
+<string name="walkthrough_perm_action_grant">Przyznaj</string>
+
+<string name="walkthrough_perm_notif_title">Powiadomienia</string>
+
+<string name="walkthrough_perm_notif_does">Przeglądaj powiadomienia z telefonu, odrzucaj je i odpowiadaj na nie oraz steruj multimediami na komputerze.</string>
+
+<string name="walkthrough_perm_battery_title">Użycie baterii bez ograniczeń</string>
+
+<string name="walkthrough_pair_title">Sparuj z komputerem</string>
+
+<string name="walkthrough_pair_subtitle">Otwórz Nectar Control na komputerze. Zeskanuj jego kod QR lub wybierz komputer poniżej.</string>
+
+<string name="walkthrough_pair_ready_title">Sparowany komputer</string>
+
+<string name="walkthrough_pair_device_online">%1$s · Połączono</string>
+
+<string name="walkthrough_pair_device_offline">%1$s · Offline</string>
+
+<string name="walkthrough_pair_scan_qr">Zeskanuj kod QR</string>
+
+<string name="walkthrough_pair_hide_qr">Ukryj skaner QR</string>
+
+<string name="walkthrough_pair_nearby_heading">Komputery w pobliżu</string>
+
+<string name="walkthrough_pair_usb_hint">Podłącz kabel USB i włącz debugowanie USB, aby sparować automatycznie.</string>
+
+<string name="guide_away_title">Łącz przez dane komórkowe</string>
+
+<string name="pair_link_title">Sparować z %1$s?</string>
+
+<string name="pair_link_body">Otwarto link parowania. Sparuj urządzenie tylko wtedy, gdy przed chwilą samodzielnie zeskanowano lub otwarto jego kod. Sparowane urządzenie może odbierać powiadomienia i wiadomości z tego telefonu.</string>
+
+<string name="pair_link_confirm">Sparuj</string>
+
+<string name="pair_link_cancel">Anuluj</string>
+
+<string name="pair_link_unknown_pc">tym urządzeniem</string>
+
+<string name="home_no_pc_body">Otwórz Nectar Control na komputerze z Windows lub Linux, aby sparować go za pomocą kodu QR lub wykrywania w sieci lokalnej, albo ponownie otwórz przewodnik konfiguracji.</string>
+
+<string name="settings_theme_artwork_color">Kolor okładki multimediów</string>
+
+<string name="device_name_in_profile">%1$s (%2$s)</string>
+
+<string name="profile_work">Służbowy</string>
+
+<string name="profile_other">Drugi profil</string>
+
+<string name="relay_settings_title">Serwery pośredniczące Iroh</string>
+
+<string name="pc_mirror_screen">Ekran %1$d</string>
+
+<string name="pc_mirror_screen_desc">Ekran %1$d z %2$d. Dotknij, aby przejść do następnego.</string>
+
+<string name="community_title">Społeczność</string>
+
+<string name="community_discord_title">Discord</string>
+
+<string name="community_x_title">𝕏</string>
+
+<string name="community_github_title">GitHub</string>
+
+<string name="remote_unsupported_device_text">Włącz Elevated na %1$s, aby sterować nim z tego telefonu.</string>
+
+<string name="settings_own_name">Nazwa tego telefonu</string>
+</resources>

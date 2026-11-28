@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+<string name="app_name">Nectar Control</string>
+
+<string name="pair_title">Bilgisayarla eşleştir</string>
+
+<string name="pair_show_title">Telefon veya tablet eşleştir</string>
+
+<string name="pair_show_hint">Diğer telefonunuzda veya tabletinizde Nectar Control\'i açın, Eşleştir\'e dokunun ve bu kodu tarayın.</string>
+
+<string name="pair_show_qr_desc">Başka bir telefon veya tablet için eşleştirme kodu</string>
+
+<string name="action_show_code">Bunun yerine telefon veya tablet eşleştir</string>
+
+<string name="pair_scan_hint">Bilgisayarınızda Nectar Control\'i açın. Kamerayı gösterdiği koda tutun. Başka bir telefon veya tablet kodunu Telefon veya tablet eşleştir bölümünde gösterir.</string>
+
+<string name="pair_nearby_title">Yakındakiyle eşleştir</string>
+
+<string name="pair_nearby_hint">Bilgisayarınızda Nectar Control\'i açın ve eşleştirme ekranını açık tutun. Bilgisayarınız burada görünür.</string>
+
+<string name="pair_looking">Bilgisayarlar aranıyor…</string>
+
+<string name="pair_joining">Eşleştiriliyor…</string>
+
+<string name="pair_connecting">Bağlanılıyor: %1$s…</string>
+
+<string name="pair_waiting">%1$s bekleniyor…</string>
+
+<string name="pair_check_code">Kodu kontrol edin</string>
+
+<string name="pair_compare_hint">%1$s cihazında da aynı kodun göründüğünden emin olun. Bu, araya başka birinin girip eşleşmesini önler.</string>
+
+<string name="pair_done_title">Eşleştirildi</string>
+
+<string name="pair_done">%1$s bu telefonla eşleştirildi.</string>
+
+<string name="pair_failed_title">Eşleştirme başarısız oldu</string>
+
+<string name="pair_failed_rejected">Kodlar eşleşmedi, bu yüzden hiçbir şey eşleştirilmedi.</string>
+
+<string name="pair_failed_declined">Eşleştirme cihazlardan birinde reddedildi.</string>
+
+<string name="pair_failed_expired">Kodun süresi doldu. Bilgisayarınızda yeni bir kod gösterin.</string>
+
+<string name="pair_failed_unreachable">Bilgisayara ulaşılamadı. İkisinin de aynı ağda olduğundan emin olun.</string>
+
+<string name="pair_failed_not_pairing">Diğer cihaz eşleşmeye hazır değil. Onun eşleştirme ekranını açın ve yeniden deneyin.</string>
+
+<string name="pair_failed_other">Bu bir Nectar Control eşleştirme kodu değil veya bir sorun oluştu.</string>
+
+<string name="your_pc">bilgisayarınız</string>
+
+<string name="camera_permission_needed">Nectar Control\'in eşleştirme kodunu taramak için kameraya ihtiyacı var. Hiçbir şey kaydedilmez.</string>
+
+<string name="ringing_title">%1$s telefonunuzu çaldırıyor</string>
+
+<string name="ringing_title_unknown">Bilgisayarınız telefonunuzu çaldırıyor</string>
+
+<string name="settings_title">Ayarlar</string>
+
+<string name="settings_search">Ayarlarda ara</string>
+
+<string name="settings_search_none">Eşleşen ayar yok.</string>
+
+<string name="settings_appearance">Görünüm</string>
+
+<string name="settings_theme">Tema</string>
+
+<string name="settings_mode">Mod</string>
+
+<string name="settings_language">Dil</string>
+
+<string name="settings_dynamic_color">Duvar kağıdından renkler</string>
+
+<string name="settings_devices">Bilgisayarlar</string>
+
+<string name="settings_about">Hakkında</string>
+
+<string name="channel_pc_media">Bilgisayarınızdaki medya</string>
+
+<string name="media_on">%2$s cihazında %1$s</string>
+
+<string name="media_play">Oynat</string>
+
+<string name="media_pause">Duraklat</string>
+
+<string name="media_next">Sonraki</string>
+
+<string name="media_previous">Önceki</string>
+
+<string name="settings_control">Bilgisayarınızdan kontrol</string>
+
+<string name="action_stop">Durdur</string>
+
+<string name="action_close_all">Tümünü kapat</string>
+
+<string name="background_title">Arka planda ulaşılabilir kalın</string>
+
+<string name="background_text">Android pil tasarrufu için Nectar Control\'i duraklatıyor, bu yüzden bilgisayarınız ona ulaşamıyor. Arka planda çalışmasına izin verin.</string>
+
+<string name="settings_background_title">Arka plan ve pil</string>
+
+<string name="settings_run_in_background">Arka planda çalıştır</string>
+
+<string name="battery_open_oem_settings">Pil ayarları</string>
+
+<string name="battery_guide_samsung">Samsung\'da: Uygulama bilgileri › Pil › Kısıtlanmamış\'ı seçin ve Cihaz bakımı › Pil › Arka plan kullanım sınırları bölümünde Nectar Control\'in asla uyku moduna alınmadığından emin olun.</string>
+
+<string name="battery_guide_xiaomi">Xiaomi / HyperOS / MIUI\'de: Nectar Control için Otomatik başlat\'ı açın ve Uygulama bilgileri › Pil tasarrufu bölümünde Kısıtlama yok\'u seçin.</string>
+
+<string name="battery_guide_oneplus">OnePlus / OxygenOS\'ta: Uygulama bilgileri › Pil kullanımı bölümünü açın, Arka plan etkinliğine izin ver ve Otomatik başlatmaya izin ver seçeneklerini açın.</string>
+
+<string name="battery_guide_oppo_realme">Oppo / Realme\'de: Uygulama bilgileri › Pil kullanımı bölümünü açın, Arka plan etkinliğine izin ver ve Otomatik başlatmaya izin ver seçeneklerini açın.</string>
+
+<string name="battery_guide_vivo">Vivo / Funtouch / OriginOS\'ta: Uygulama bilgileri › Pil bölümünü açın, Kısıtlanmamış\'ı (Yüksek arka plan güç kullanımı) seçin ve Otomatik başlat\'a izin verin.</string>
+
+<string name="battery_guide_huawei">Huawei / Honor\'da: Uygulama başlatma\'yı (Telefon Yöneticisi) açın, Nectar Control için Otomatik olarak yönet\'i kapatın ve Otomatik başlatma, İkincil başlatma ve Arka planda çalıştır seçeneklerini açık tutun.</string>
+
+<string name="battery_guide_pixel">Pixel\'de: Uygulama bilgileri › Uygulama pil kullanımı bölümünü açın, Arka plan kullanımına izin ver\'e dokunun ve Kısıtlanmamış\'ı seçin.</string>
+
+<string name="theme_hive">Hive</string>
+
+<string name="support_title">Nectar Control\'i destekle</string>
+
+<string name="settings_comb_motion">Hareketli petek</string>
+
+<string name="theme_bloom">Bloom</string>
+
+<string name="theme_graphite">Graphite</string>
+
+<string name="mode_light">Açık</string>
+
+<string name="mode_dark">Koyu</string>
+
+<string name="core_failed">Nectar Control başlatılamadı: %1$s</string>
+
+<string name="action_pair">Eşleştir</string>
+
+<string name="action_pair_nearby">Bunun yerine yakındakiyle eşleştir</string>
+
+<string name="action_scan_instead">Bunun yerine kod tara</string>
+
+<string name="action_codes_match">Kodlar eşleşiyor</string>
+
+<string name="action_codes_differ">Eşleşmiyor</string>
+
+<string name="action_try_again">Tekrar dene</string>
+
+<string name="action_cancel">İptal</string>
+
+<string name="action_allow_camera">Kameraya izin ver</string>
+
+<string name="action_ring_pc">Bilgisayarı çaldır</string>
+
+<string name="action_stop_ringing">Çalmayı durdur</string>
+
+<string name="action_stop_service">Kapat</string>
+
+<string name="action_unpair">Eşleştirmeyi kaldır</string>
+
+<string name="action_pair_new">Başka bir bilgisayar eşleştir</string>
+
+<string name="action_refresh">Yenile</string>
+
+<string name="action_unlock_pc">Bilgisayarın kilidini aç</string>
+
+<string name="pc_unlock_unavailable">Bilgisayarı kilitle, ardından iki cihaz da aynı ağa bağlıyken tekrar dene.</string>
+
+<string name="action_sleep_pc">Uyut</string>
+
+<string name="pc_restart_requested">%1$s için yeniden başlatma istendi.</string>
+
+<string name="action_wake_pc">Uyandır</string>
+
+<string name="action_disconnect">Bağlantıyı kes</string>
+
+<string name="action_stop_reconnecting">Yeniden bağlanmayı durdur</string>
+
+<string name="action_reconnect">Yeniden bağlan</string>
+
+<string name="wake_waking">%1$s uyandırılıyor…</string>
+
+<string name="wake_timeout_title">%1$s henüz uyanmadı</string>
+
+<string name="wake_timeout_text">Şunları kontrol edin:\n• Wake-on-LAN, BIOS/UEFI\'de ve Windows\'ta ağ bağdaştırıcısının ayarlarında (Güç Yönetimi ve Wake on Magic Packet) etkin.\n• %1$s kapatıldıysa Ethernet\'e bağlı (Wi-Fi ile uyandırma, kapalı durumdan nadiren çalışır).\n• Bu telefon %1$s ile aynı ağda.</string>
+
+<string name="wake_not_ready">Bu telefonun ağ adresini öğrenmesi için %1$s cihazına bir kez bağlanın.</string>
+
+<string name="pc_locked">%1$s kilitlendi.</string>
+
+<string name="pc_sleeping">%1$s uyku moduna geçiyor.</string>
+
+<string name="pc_hibernating">%1$s hazırda bekletmeye geçiyor.</string>
+
+<string name="pc_shutting_down">%1$s kapanıyor.</string>
+
+<string name="pc_actions_off">%1$s üzerinde bu telefon için kilitleme ve uyku kapalı.</string>
+
+<string name="channel_connection">Bağlantı</string>
+
+<string name="channel_ringing">Telefonumu bul</string>
+
+<string name="notification_connected_to">%1$s cihazına bağlı</string>
+
+<plurals name="notification_connected_pcs">
+        <item quantity="one">%1$d bilgisayara bağlı</item>
+        <item quantity="other">%1$d bilgisayara bağlı</item>
+    </plurals>
+
+<string name="notification_waiting">Bilgisayarınız bekleniyor</string>
+
+<string name="notification_usb_only">Yalnızca USB: kablo bekleniyor</string>
+
+<string name="notification_waiting_network">Bilgisayarına ulaşmak için Wi-Fi bekleniyor</string>
+
+<string name="notification_stopped_looking">Bilgisayarını arama durdu. Yeniden aramak için Nectar Control\'i aç</string>
+
+<string name="notification_unknown_network">Bu ağda bilgisayarın aranmıyor</string>
+
+<string name="notification_not_paired">Henüz bir bilgisayarla eşleştirilmedi</string>
+
+<string name="action_remote_pc">Bilgisayarı kontrol et</string>
+
+<string name="action_back">Geri</string>
+
+<string name="settings_remote">Bilgisayarınızı kontrol edin</string>
+
+<string name="settings_volume_keys_control_pc">Ses düğmeleri bilgisayarınızı kontrol eder</string>
+
+<string name="settings_hide_from_recents">Son uygulamalardan gizle</string>
+
+<string name="settings_touchpad_sensitivity">Dokunmatik yüzey hızı</string>
+
+<string name="remote_mode_touchpad">Dokunmatik yüzey</string>
+
+<string name="remote_mode_air">Air mouse</string>
+
+<string name="remote_mode_presentation">Sunum</string>
+
+<string name="remote_touchpad_hint">Taşımak için sürükleyin · Tıklamak için dokunun · Sağ tık veya kaydırma için iki parmak · Sürüklemek için iki kez dokunup basılı tutun</string>
+
+<string name="remote_air_hold">%1$s üzerinde nişan almak için basılı tutun</string>
+
+<string name="remote_air_active">%1$s üzerinde hareket ediyor · telefonu eğin veya tıklamak için dokunun</string>
+
+<string name="remote_air_hint">İşaretçiyi hareket ettirmek için alana basılı tutup telefonu eğin · Tıklamak için alana dokunun · Kaydırmak için iki parmakla sürükleyin</string>
+
+<string name="gamepad_open">Oyun kumandası</string>
+
+<string name="gamepad_title">%1$s için oyun kumandası</string>
+
+<string name="gamepad_close">Kapat</string>
+
+<string name="gamepad_retry">Tekrar dene</string>
+
+<string name="gamepad_connecting">%1$s cihazına kumanda bağlanıyor…</string>
+
+<string name="gamepad_offline">%1$s çevrimdışı</string>
+
+<string name="gamepad_failed">%1$s cihazına kumanda bağlanamadı</string>
+
+<string name="gamepad_driver_title">%1$s için kumanda sürücüsü gerekiyor</string>
+
+<string name="gamepad_driver_text">%1$s cihazına ViGEmBus yükleyip tekrar deneyin. Oyunlar bir Xbox kumandası görecek.</string>
+
+<string name="remote_air_no_gyro_title">Bu telefonda jiroskop yok</string>
+
+<string name="remote_air_no_gyro_text">Air mouse, telefonu nasıl eğdiğinizi izlemek için jiroskop kullanır. Bunun yerine Dokunmatik yüzey modunu kullanın.</string>
+
+<string name="remote_left_click">Sol</string>
+
+<string name="remote_right_click">Sağ</string>
+
+<string name="remote_middle_click">Orta</string>
+
+<string name="remote_keyboard">Klavye</string>
+
+<string name="remote_more_controls">Daha fazla</string>
+
+<string name="remote_touchpad_only">Yalnızca dokunmatik yüzey</string>
+
+<string name="remote_type_placeholder">%1$s cihazına yazın…</string>
+
+<string name="remote_dictate">Dikte et</string>
+
+<string name="remote_dictate_stop">Durdur</string>
+
+<string name="remote_dictate_hint">%1$s cihazına konuşmak için Dikte et\'e dokunun veya basılı tutun</string>
+
+<string name="remote_dictate_listening">%1$s için dinleniyor…</string>
+
+<string name="remote_dictate_typing">%1$s cihazına yazılıyor…</string>
+
+<string name="remote_dictate_typed">%1$s cihazına yazıldı: “%2$s”</string>
+
+<string name="remote_dictate_no_recognizer">Bu telefonda konuşma tanıma yüklü değil.</string>
+
+<string name="remote_dictate_no_speech">Hiçbir şey algılanmadı. Tekrar denemek için Dikte et\'e dokunun veya basılı tutun.</string>
+
+<string name="remote_dictate_error">Konuşma tanıma tamamlanamadı. Tekrar denemek için Dikte et\'e dokunun veya basılı tutun.</string>
+
+<string name="remote_dictate_permission_needed">Nectar Control\'in %1$s cihazına dikte edebilmesi için mikrofon erişimine ihtiyacı var.</string>
+
+<string name="remote_denied_title">%1$s üzerinde kontrole izin verin</string>
+
+<string name="remote_denied_text">%1$s üzerinde, Nectar Control\'in sorduğu pencerede veya Ayarlar › Cihazlar bölümünde bu telefondan kontrole izin verin.</string>
+
+<string name="remote_offline_text">%1$s şu anda bağlı değil.</string>
+
+<string name="remote_unsupported_text">Bu telefondan kontrol etmek için %1$s cihazındaki Nectar Control\'i güncelleyin.</string>
+
+<string name="remote_slide_next">Sonraki slayt</string>
+
+<string name="remote_slide_prev">Önceki</string>
+
+<string name="remote_slide_start">Gösteriyi başlat</string>
+
+<string name="remote_slide_stop">Gösteriyi bitir</string>
+
+<string name="remote_slide_black">Siyah ekran</string>
+
+<string name="remote_laser_hold">Lazer işaretçi için basılı tutun</string>
+
+<string name="remote_laser_active">%1$s üzerinde lazer · telefonu eğin veya burada sürükleyin</string>
+
+<string name="remote_volume_hint">Bu ekran açıkken ses düğmeleri de slayt değiştirir.</string>
+
+<string name="remote_mode_screen">Ekran</string>
+
+<string name="pc_mirror_connecting">Bağlanılıyor: %1$s…</string>
+
+<string name="pc_mirror_capture_failed">Ekran paylaşımı başarısız oldu. Bilgisayarın kilidini açın, paylaşım izinlerini kontrol edin ve tekrar deneyin.</string>
+
+<string name="pc_mirror_fullscreen">Tam ekran</string>
+
+<string name="pc_mirror_exit_fullscreen">Tam ekrandan çık</string>
+
+<string name="pc_mirror_right_click">Sağ tık</string>
+
+<string name="pc_mirror_task_view">Görev Görünümü</string>
+
+<string name="pc_mirror_keyboard">Klavye</string>
+
+<string name="pc_mirror_hide_keyboard">Tuşları gizle</string>
+
+<string name="pc_mirror_enter">Enter</string>
+
+<string name="pc_mirror_backspace">Backspace</string>
+
+<string name="pc_mirror_quality_720p">720p</string>
+
+<string name="pc_mirror_quality_1080p">1080p</string>
+
+<string name="pc_mirror_quality_desc">Yayın kalitesi: %1$s</string>
+
+<string name="pc_mirror_viewport_desc">%1$s ekranı</string>
+
+<string name="channel_unlock_requests">Bilgisayar kilidini açma</string>
+
+<string name="unlock_enroll_title">%1$s bu telefonla kilidi açılsın mı?</string>
+
+<string name="unlock_enroll_text">Artık parmak iziniz %1$s kilidini açabilir. Her seferinde istenir.</string>
+
+<string name="linux_unlock_enroll_text">Onayladıktan sonra Linux kilit açma anahtarının parmak izini iki cihazda karşılaştır.</string>
+
+<string name="linux_unlock_key_fingerprint">Linux kilit açma anahtarının parmak izi</string>
+
+<string name="linux_unlock_confirm_fingerprint">Onaylamadan önce %1$s (%2$s) için bu SHA-256 parmak izini bilgisayarındaki parmak iziyle karşılaştır.\n\n%3$s</string>
+
+<string name="unlock_request_title">%1$s kilidi açılsın mı?</string>
+
+<string name="unlock_request_text">%1$s olarak</string>
+
+<string name="unlock_prompt_text">Yalnızca şu anda bu bilgisayarın başındaysanız onaylayın.</string>
+
+<string name="unlock_pc_toggle">Bu bilgisayarın kilidini parmak izinizle açın</string>
+
+<string name="error_not_connected">Bilgisayar şu anda bağlı değil.</string>
+
+<string name="error_not_paired">Bu bilgisayar artık eşleştirilmiş değil.</string>
+
+<string name="error_timed_out">Bilgisayar zamanında yanıt vermedi.</string>
+
+<string name="error_unsupported">Bilgisayardaki uygulama bunu henüz desteklemiyor.</string>
+
+<string name="error_generic">Bir sorun oluştu.</string>
+
+<string name="settings_home_card_color">Ana ekran kartı rengi</string>
+
+<string name="settings_amoled">Saf siyah (AMOLED)</string>
+
+<string name="deck_default_switch_window">Pencere değiştir</string>
+
+<string name="remote_key_ctrl">Ctrl</string>
+
+<string name="remote_key_alt">Alt</string>
+
+<string name="remote_key_shift">Shift</string>
+
+<string name="remote_key_win">Win</string>
+
+<string name="remote_key_esc">Esc</string>
+
+<string name="remote_key_esc_desc">Escape</string>
+
+<string name="remote_key_tab">Tab</string>
+
+<string name="remote_key_left_desc">Sol ok</string>
+
+<string name="remote_key_up_desc">Yukarı ok</string>
+
+<string name="remote_key_down_desc">Aşağı ok</string>
+
+<string name="remote_key_right_desc">Sağ ok</string>
+
+<string name="remote_key_home">Home</string>
+
+<string name="remote_key_end">End</string>
+
+<string name="remote_key_del">Del</string>
+
+<string name="remote_key_del_desc">Delete</string>
+
+<string name="remote_key_copy">Kopyala</string>
+
+<string name="remote_key_paste">Yapıştır</string>
+
+<string name="remote_key_undo">Geri al</string>
+
+<string name="companion_wake_title">Bilgisayar yakındayken uyandır (Companion Device)</string>
+
+<string name="send_queue_full">Gönderim kuyruğu dolu. Temizleyin veya bekleyen öğelerin bitmesini bekleyin.</string>
+
+<string name="walkthrough_step_progress">Adım %1$d / %2$d</string>
+
+<string name="walkthrough_action_skip">Kurulumu atla</string>
+
+<string name="walkthrough_action_get_started">Başlayın</string>
+
+<string name="walkthrough_action_done">Bitti</string>
+
+<string name="walkthrough_welcome_title">Telefonunuzu ve bilgisayarınızı bağlayın</string>
+
+<string name="walkthrough_welcome_subtitle">Bildirimler, aramalar, mesajlar, dosyalar, pano, kamera ve ekran; bilgisayarınızla paylaşılır.</string>
+
+<string name="walkthrough_welcome_tls_title">Uçtan uca şifreli (TLS 1.3)</string>
+
+<string name="walkthrough_welcome_tls_body">Her bağlantı karşılıklı doğrulanmış cihaz sertifikaları kullanır.</string>
+
+<string name="walkthrough_welcome_lan_title">Wi-Fi, Ethernet veya USB üzerinden doğrudan</string>
+
+<string name="walkthrough_welcome_lan_body">Trafik ağınızda kalır. Aktarma sunucusu yalnızca Mobil veri üzerinden bağlan açıkken kullanılır.</string>
+
+<string name="walkthrough_welcome_local_title">Hesap veya bulut depolama yok</string>
+
+<string name="walkthrough_welcome_local_body">Cihaz anahtarları Windows DPAPI ve Android Keystore ile korunur.</string>
+
+<string name="walkthrough_permissions_title">İzinler</string>
+
+<string name="walkthrough_permissions_subtitle">Yalnızca kullandıklarınıza izin verin. Herhangi bir izni daha sonra Ayarlar\'dan değiştirebilirsiniz.</string>
+
+<string name="walkthrough_permissions_granted_badge">%1$d / %2$d izin verildi</string>
+
+<string name="walkthrough_perm_action_grant">İzin ver</string>
+
+<string name="walkthrough_perm_notif_title">Bildirimler</string>
+
+<string name="walkthrough_perm_notif_does">Telefon bildirimlerini bilgisayarınızda görün, kapatın ve yanıtlayın; medyayı kontrol edin.</string>
+
+<string name="walkthrough_perm_battery_title">Kısıtlanmamış pil</string>
+
+<string name="walkthrough_pair_title">Bilgisayarınızla eşleştirin</string>
+
+<string name="walkthrough_pair_subtitle">Bilgisayarınızda Nectar Control\'i açın. QR kodunu tarayın veya aşağıdan bilgisayarınızı seçin.</string>
+
+<string name="walkthrough_pair_ready_title">Eşleştirilmiş bilgisayar</string>
+
+<string name="walkthrough_pair_device_online">%1$s · Bağlı</string>
+
+<string name="walkthrough_pair_device_offline">%1$s · Çevrimdışı</string>
+
+<string name="walkthrough_pair_scan_qr">QR kodunu tara</string>
+
+<string name="walkthrough_pair_hide_qr">QR tarayıcıyı gizle</string>
+
+<string name="walkthrough_pair_nearby_heading">Yakındaki bilgisayarlar</string>
+
+<string name="walkthrough_pair_usb_hint">Otomatik eşleştirmek için USB hata ayıklama açıkken bir USB kablosu bağlayın.</string>
+
+<string name="guide_away_title">Mobil veri üzerinden bağlan</string>
+
+<string name="pair_link_title">%1$s ile eşleştirilsin mi?</string>
+
+<string name="pair_link_body">Bir eşleştirme bağlantısı açıldı. Yalnızca bu cihazın kodunu az önce kendiniz taradıysanız veya açtıysanız eşleştirin. Eşleştirilmiş bir cihaz bu telefonun bildirimlerini ve mesajlarını alabilir.</string>
+
+<string name="pair_link_confirm">Eşleştir</string>
+
+<string name="pair_link_cancel">İptal</string>
+
+<string name="pair_link_unknown_pc">bu cihaz</string>
+
+<string name="home_no_pc_body">QR kodu veya yerel keşifle eşleştirmek için Windows ya da Linux bilgisayarınızda Nectar Control\'i açın veya kurulum rehberini yeniden açın.</string>
+
+<string name="settings_theme_artwork_color">Medya kapak görseli rengi</string>
+
+<string name="device_name_in_profile">%1$s (%2$s)</string>
+
+<string name="profile_work">İş</string>
+
+<string name="profile_other">İkinci profil</string>
+
+<string name="relay_settings_title">Iroh aktarma sunucuları</string>
+
+<string name="pc_mirror_screen">Ekran %1$d</string>
+
+<string name="pc_mirror_screen_desc">%2$d ekrandan %1$d. gösteriliyor. Sonraki için dokun.</string>
+
+<string name="community_title">Topluluk</string>
+
+<string name="community_discord_title">Discord</string>
+
+<string name="community_x_title">𝕏</string>
+
+<string name="community_github_title">GitHub</string>
+
+<string name="remote_unsupported_device_text">Bu telefondan kontrol etmek için %1$s üzerinde Elevated\'ı açın.</string>
+
+<string name="settings_own_name">Bu telefonun adı</string>
+</resources>

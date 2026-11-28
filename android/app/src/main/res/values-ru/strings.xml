@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+<string name="app_name">Nectar Control</string>
+
+<string name="pair_title">Связать с ПК</string>
+
+<string name="pair_show_title">Связать телефон или планшет</string>
+
+<string name="pair_show_hint">На другом телефоне или планшете откройте Nectar Control, нажмите «Связать» и отсканируйте этот код.</string>
+
+<string name="pair_show_qr_desc">Код связи для другого телефона или планшета</string>
+
+<string name="action_show_code">Связать телефон или планшет</string>
+
+<string name="pair_scan_hint">На ПК откройте Nectar Control. Наведите камеру на показанный код. Другой телефон или планшет показывает свой код в разделе «Связать телефон или планшет».</string>
+
+<string name="pair_nearby_title">Связать устройство поблизости</string>
+
+<string name="pair_nearby_hint">На ПК откройте Nectar Control и не закрывайте экран связи. Он появится здесь.</string>
+
+<string name="pair_looking">Поиск ПК…</string>
+
+<string name="pair_joining">Связывание…</string>
+
+<string name="pair_connecting">Подключение к %1$s…</string>
+
+<string name="pair_waiting">Ожидание %1$s…</string>
+
+<string name="pair_check_code">Проверьте код</string>
+
+<string name="pair_compare_hint">Убедитесь, что на %1$s отображается тот же код. Это не позволит посторонним устройствам установить связь.</string>
+
+<string name="pair_done_title">Связано</string>
+
+<string name="pair_done">%1$s связан с этим телефоном.</string>
+
+<string name="pair_failed_title">Связать не удалось</string>
+
+<string name="pair_failed_rejected">Коды не совпали, поэтому ничего не связано.</string>
+
+<string name="pair_failed_declined">Связывание отклонено на одном из устройств.</string>
+
+<string name="pair_failed_expired">Срок действия кода истёк. Покажите новый на ПК.</string>
+
+<string name="pair_failed_unreachable">Не удалось связаться с ПК. Убедитесь, что оба устройства в одной сети.</string>
+
+<string name="pair_failed_not_pairing">Другое устройство не готово к сопряжению. Откройте на нём экран сопряжения и попробуйте снова.</string>
+
+<string name="pair_failed_other">Это не код связи Nectar Control, или что-то пошло не так.</string>
+
+<string name="your_pc">ваш ПК</string>
+
+<string name="camera_permission_needed">Nectar Control нужна камера, чтобы отсканировать код связи. Ничего не записывается.</string>
+
+<string name="ringing_title">%1$s вызывает ваш телефон</string>
+
+<string name="ringing_title_unknown">Ваш ПК вызывает телефон</string>
+
+<string name="settings_title">Настройки</string>
+
+<string name="settings_search">Поиск по настройкам</string>
+
+<string name="settings_search_none">Нет подходящих настроек.</string>
+
+<string name="settings_appearance">Оформление</string>
+
+<string name="settings_theme">Тема</string>
+
+<string name="settings_mode">Режим</string>
+
+<string name="settings_language">Язык</string>
+
+<string name="settings_dynamic_color">Цвета обоев</string>
+
+<string name="settings_devices">ПК</string>
+
+<string name="settings_about">О приложении</string>
+
+<string name="channel_pc_media">Медиа на ПК</string>
+
+<string name="media_on">%1$s на %2$s</string>
+
+<string name="media_play">Воспроизвести</string>
+
+<string name="media_pause">Пауза</string>
+
+<string name="media_next">Далее</string>
+
+<string name="media_previous">Назад</string>
+
+<string name="settings_control">Управление с ПК</string>
+
+<string name="action_stop">Остановить</string>
+
+<string name="action_close_all">Закрыть все</string>
+
+<string name="background_title">Оставаться доступным в фоне</string>
+
+<string name="background_text">Android приостанавливает Nectar Control для экономии батареи, поэтому ПК не может с ним связаться. Разрешите ему работать в фоне.</string>
+
+<string name="settings_background_title">Фон и батарея</string>
+
+<string name="settings_run_in_background">Работать в фоне</string>
+
+<string name="battery_open_oem_settings">Настройки батареи</string>
+
+<string name="battery_guide_samsung">На Samsung: откройте «О приложении» › Батарея › выберите «Без ограничений», а в Обслуживание устройства › Батарея › Ограничения фонового использования убедитесь, что Nectar Control никогда не переводится в спящий режим.</string>
+
+<string name="battery_guide_xiaomi">На Xiaomi / HyperOS / MIUI: включите автозапуск для Nectar Control, а в «О приложении» › Контроль активности выберите «Нет ограничений».</string>
+
+<string name="battery_guide_oneplus">На OnePlus / OxygenOS: откройте «О приложении» › Использование батареи › включите «Разрешить фоновую активность» и «Разрешить автозапуск».</string>
+
+<string name="battery_guide_oppo_realme">На Oppo / Realme: откройте «О приложении» › Использование батареи › включите «Разрешить фоновую активность» и «Разрешить автозапуск».</string>
+
+<string name="battery_guide_vivo">На Vivo / Funtouch / OriginOS: откройте «О приложении» › Батарея › выберите «Без ограничений» (высокое фоновое энергопотребление) и разрешите автозапуск.</string>
+
+<string name="battery_guide_huawei">На Huawei / Honor: откройте «Запуск приложений» (Диспетчер телефона) › отключите «Автоматическое управление» для Nectar Control и оставьте включёнными автозапуск, косвенный запуск и работу в фоне.</string>
+
+<string name="battery_guide_pixel">На Pixel: откройте «О приложении» › Использование батареи приложением › нажмите «Разрешить использование в фоне» и выберите «Без ограничений».</string>
+
+<string name="theme_hive">Hive</string>
+
+<string name="support_title">Поддержать Nectar Control</string>
+
+<string name="settings_comb_motion">Анимированные соты</string>
+
+<string name="theme_bloom">Bloom</string>
+
+<string name="theme_graphite">Graphite</string>
+
+<string name="mode_light">Светлый</string>
+
+<string name="mode_dark">Тёмный</string>
+
+<string name="core_failed">Nectar Control не удалось запустить: %1$s</string>
+
+<string name="action_pair">Связать</string>
+
+<string name="action_pair_nearby">Связать устройство поблизости</string>
+
+<string name="action_scan_instead">Сканировать код</string>
+
+<string name="action_codes_match">Коды совпадают</string>
+
+<string name="action_codes_differ">Не совпадают</string>
+
+<string name="action_try_again">Повторить</string>
+
+<string name="action_cancel">Отмена</string>
+
+<string name="action_allow_camera">Разрешить камеру</string>
+
+<string name="action_ring_pc">Позвонить на ПК</string>
+
+<string name="action_stop_ringing">Остановить звонок</string>
+
+<string name="action_stop_service">Выключить</string>
+
+<string name="action_unpair">Отвязать</string>
+
+<string name="action_pair_new">Связать ещё один ПК</string>
+
+<string name="action_refresh">Обновить</string>
+
+<string name="action_unlock_pc">Разблокировать ПК</string>
+
+<string name="pc_unlock_unavailable">Заблокируйте ПК и повторите попытку, когда оба устройства будут подключены к одной сети.</string>
+
+<string name="action_sleep_pc">Сон</string>
+
+<string name="pc_restart_requested">Запрошена перезагрузка %1$s.</string>
+
+<string name="action_wake_pc">Разбудить</string>
+
+<string name="action_disconnect">Отключить</string>
+
+<string name="action_stop_reconnecting">Не переподключаться</string>
+
+<string name="action_reconnect">Переподключить</string>
+
+<string name="wake_waking">Пробуждение %1$s…</string>
+
+<string name="wake_timeout_title">%1$s пока не проснулся</string>
+
+<string name="wake_timeout_text">Проверьте, что:\n• Wake-on-LAN включён в BIOS/UEFI и в настройках сетевого адаптера в Windows (управление питанием и пробуждение по Magic Packet).\n• %1$s подключён по Ethernet, если он был выключен (по Wi-Fi пробуждение из выключенного состояния работает редко).\n• Этот телефон в той же сети, что и %1$s.</string>
+
+<string name="wake_not_ready">Один раз подключитесь к %1$s, чтобы телефон узнал его сетевой адрес.</string>
+
+<string name="pc_locked">%1$s заблокирован.</string>
+
+<string name="pc_sleeping">%1$s переходит в сон.</string>
+
+<string name="pc_hibernating">%1$s переходит в гибернацию.</string>
+
+<string name="pc_shutting_down">%1$s выключается.</string>
+
+<string name="pc_actions_off">Блокировка и сон выключены для этого телефона на %1$s.</string>
+
+<string name="channel_connection">Подключение</string>
+
+<string name="channel_ringing">Найти телефон</string>
+
+<string name="notification_connected_to">Подключено к %1$s</string>
+
+<plurals name="notification_connected_pcs">
+        <item quantity="one">Подключено к %1$d ПК</item>
+        <item quantity="few">Подключено к %1$d ПК</item>
+        <item quantity="many">Подключено к %1$d ПК</item>
+        <item quantity="other">Подключено к %1$d ПК</item>
+    </plurals>
+
+<string name="notification_waiting">Ожидание ПК</string>
+
+<string name="notification_usb_only">Только USB: ожидание кабеля</string>
+
+<string name="notification_waiting_network">Ждёт Wi-Fi, чтобы подключиться к ПК</string>
+
+<string name="notification_stopped_looking">Поиск ПК остановлен. Откройте Nectar Control, чтобы искать снова</string>
+
+<string name="notification_unknown_network">В этой сети ПК не ищется</string>
+
+<string name="notification_not_paired">Ещё не связан с ПК</string>
+
+<string name="action_remote_pc">Управление ПК</string>
+
+<string name="action_back">Назад</string>
+
+<string name="settings_remote">Управление ПК</string>
+
+<string name="settings_volume_keys_control_pc">Кнопки громкости управляют ПК</string>
+
+<string name="settings_hide_from_recents">Скрыть из недавних приложений</string>
+
+<string name="settings_touchpad_sensitivity">Скорость тачпада</string>
+
+<string name="remote_mode_touchpad">Тачпад</string>
+
+<string name="remote_mode_air">Аэромышь</string>
+
+<string name="remote_mode_presentation">Презентация</string>
+
+<string name="remote_touchpad_hint">Ведите, чтобы двигать · Нажмите, чтобы щёлкнуть · Двумя пальцами — правый щелчок или прокрутка · Двойное нажатие с удержанием — перетаскивание</string>
+
+<string name="remote_air_hold">Удерживайте, чтобы целиться в %1$s</string>
+
+<string name="remote_air_active">Движение на %1$s · наклоняйте телефон или нажмите, чтобы щёлкнуть</string>
+
+<string name="remote_air_hint">Удерживайте панель и наклоняйте телефон, чтобы двигать указатель · Нажмите на панель, чтобы щёлкнуть · Проведите двумя пальцами для прокрутки</string>
+
+<string name="gamepad_open">Геймпад</string>
+
+<string name="gamepad_title">Геймпад для %1$s</string>
+
+<string name="gamepad_close">Закрыть</string>
+
+<string name="gamepad_retry">Повторить</string>
+
+<string name="gamepad_connecting">Подключение контроллера к %1$s…</string>
+
+<string name="gamepad_offline">%1$s не в сети</string>
+
+<string name="gamepad_failed">Не удалось подключить контроллер к %1$s</string>
+
+<string name="gamepad_driver_title">%1$s нужен драйвер контроллера</string>
+
+<string name="gamepad_driver_text">Установите ViGEmBus на %1$s и повторите попытку. Игры увидят контроллер Xbox.</string>
+
+<string name="remote_air_no_gyro_title">На этом телефоне нет гироскопа</string>
+
+<string name="remote_air_no_gyro_text">Аэромышь следит за наклоном телефона с помощью гироскопа. Используйте режим тачпада.</string>
+
+<string name="remote_left_click">Левая</string>
+
+<string name="remote_right_click">Правая</string>
+
+<string name="remote_middle_click">Средняя</string>
+
+<string name="remote_keyboard">Клавиатура</string>
+
+<string name="remote_more_controls">Ещё</string>
+
+<string name="remote_touchpad_only">Только тачпад</string>
+
+<string name="remote_type_placeholder">Печатать на %1$s…</string>
+
+<string name="remote_dictate">Диктовать</string>
+
+<string name="remote_dictate_stop">Стоп</string>
+
+<string name="remote_dictate_hint">Нажмите или удерживайте «Диктовать», чтобы говорить в %1$s</string>
+
+<string name="remote_dictate_listening">Слушаю для %1$s…</string>
+
+<string name="remote_dictate_typing">Печать на %1$s…</string>
+
+<string name="remote_dictate_typed">Напечатано на %1$s: «%2$s»</string>
+
+<string name="remote_dictate_no_recognizer">На этом телефоне не установлено распознавание речи.</string>
+
+<string name="remote_dictate_no_speech">Ничего не расслышал. Нажмите или удерживайте «Диктовать», чтобы попробовать снова.</string>
+
+<string name="remote_dictate_error">Распознавание речи не завершилось. Нажмите или удерживайте «Диктовать», чтобы попробовать снова.</string>
+
+<string name="remote_dictate_permission_needed">Nectar Control нужен доступ к микрофону, чтобы диктовать в %1$s.</string>
+
+<string name="remote_denied_title">Разрешите управление на %1$s</string>
+
+<string name="remote_denied_text">На %1$s разрешите управление с этого телефона в запросе Nectar Control или в Настройки › Устройства.</string>
+
+<string name="remote_offline_text">%1$s сейчас не подключён.</string>
+
+<string name="remote_unsupported_text">Обновите Nectar Control на %1$s, чтобы управлять им с этого телефона.</string>
+
+<string name="remote_slide_next">Следующий слайд</string>
+
+<string name="remote_slide_prev">Назад</string>
+
+<string name="remote_slide_start">Начать показ</string>
+
+<string name="remote_slide_stop">Завершить показ</string>
+
+<string name="remote_slide_black">Чёрный экран</string>
+
+<string name="remote_laser_hold">Удерживайте для лазерной указки</string>
+
+<string name="remote_laser_active">Указка на %1$s · наклоняйте телефон или ведите здесь</string>
+
+<string name="remote_volume_hint">Кнопки громкости тоже переключают слайды, пока открыт этот экран.</string>
+
+<string name="remote_mode_screen">Экран</string>
+
+<string name="pc_mirror_connecting">Подключение к %1$s…</string>
+
+<string name="pc_mirror_capture_failed">Не удалось показать экран. Разблокируйте ПК, проверьте разрешения на показ экрана и попробуйте снова.</string>
+
+<string name="pc_mirror_fullscreen">Полный экран</string>
+
+<string name="pc_mirror_exit_fullscreen">Выйти из полноэкранного режима</string>
+
+<string name="pc_mirror_right_click">Правый щелчок</string>
+
+<string name="pc_mirror_task_view">Представление задач</string>
+
+<string name="pc_mirror_keyboard">Клавиатура</string>
+
+<string name="pc_mirror_hide_keyboard">Скрыть клавиши</string>
+
+<string name="pc_mirror_enter">Ввод</string>
+
+<string name="pc_mirror_backspace">Стереть</string>
+
+<string name="pc_mirror_quality_720p">720p</string>
+
+<string name="pc_mirror_quality_1080p">1080p</string>
+
+<string name="pc_mirror_quality_desc">Качество трансляции: %1$s</string>
+
+<string name="pc_mirror_viewport_desc">Экран %1$s</string>
+
+<string name="channel_unlock_requests">Разблокировка ПК</string>
+
+<string name="unlock_enroll_title">Разрешить разблокировать %1$s этим телефоном?</string>
+
+<string name="unlock_enroll_text">Теперь отпечаток пальца сможет разблокировать %1$s. Он запрашивается каждый раз.</string>
+
+<string name="linux_unlock_enroll_text">После одобрения сравните отпечаток ключа разблокировки Linux на обоих устройствах.</string>
+
+<string name="linux_unlock_key_fingerprint">Отпечаток ключа разблокировки Linux</string>
+
+<string name="linux_unlock_confirm_fingerprint">Перед подтверждением сравните этот отпечаток SHA-256 для %1$s (%2$s) с отпечатком на компьютере.\n\n%3$s</string>
+
+<string name="unlock_request_title">Разблокировать %1$s?</string>
+
+<string name="unlock_request_text">Пользователь: %1$s</string>
+
+<string name="unlock_prompt_text">Подтверждайте, только если вы сейчас у этого ПК.</string>
+
+<string name="unlock_pc_toggle">Разблокировать этот ПК отпечатком пальца</string>
+
+<string name="error_not_connected">ПК сейчас не подключён.</string>
+
+<string name="error_not_paired">Этот ПК больше не связан.</string>
+
+<string name="error_timed_out">ПК не ответил вовремя.</string>
+
+<string name="error_unsupported">Приложение на ПК пока это не поддерживает.</string>
+
+<string name="error_generic">Что-то пошло не так.</string>
+
+<string name="settings_home_card_color">Цвет карточки на главном экране</string>
+
+<string name="settings_amoled">Чёрный (AMOLED)</string>
+
+<string name="deck_default_switch_window">Переключить окно</string>
+
+<string name="remote_key_ctrl">Ctrl</string>
+
+<string name="remote_key_alt">Alt</string>
+
+<string name="remote_key_shift">Shift</string>
+
+<string name="remote_key_win">Win</string>
+
+<string name="remote_key_esc">Esc</string>
+
+<string name="remote_key_esc_desc">Escape</string>
+
+<string name="remote_key_tab">Tab</string>
+
+<string name="remote_key_left_desc">Стрелка влево</string>
+
+<string name="remote_key_up_desc">Стрелка вверх</string>
+
+<string name="remote_key_down_desc">Стрелка вниз</string>
+
+<string name="remote_key_right_desc">Стрелка вправо</string>
+
+<string name="remote_key_home">Home</string>
+
+<string name="remote_key_end">End</string>
+
+<string name="remote_key_del">Del</string>
+
+<string name="remote_key_del_desc">Delete</string>
+
+<string name="remote_key_copy">Копировать</string>
+
+<string name="remote_key_paste">Вставить</string>
+
+<string name="remote_key_undo">Отменить</string>
+
+<string name="companion_wake_title">Пробуждаться, когда ПК рядом (Companion Device)</string>
+
+<string name="send_queue_full">Очередь отправки заполнена. Очистите её или дождитесь завершения.</string>
+
+<string name="walkthrough_step_progress">Шаг %1$d из %2$d</string>
+
+<string name="walkthrough_action_skip">Пропустить настройку</string>
+
+<string name="walkthrough_action_get_started">Начать</string>
+
+<string name="walkthrough_action_done">Готово</string>
+
+<string name="walkthrough_welcome_title">Свяжите телефон и ПК</string>
+
+<string name="walkthrough_welcome_subtitle">Уведомления, вызовы, сообщения, файлы, буфер обмена, камера и экран вместе с ПК.</string>
+
+<string name="walkthrough_welcome_tls_title">Сквозное шифрование (TLS 1.3)</string>
+
+<string name="walkthrough_welcome_tls_body">Каждое подключение использует взаимно проверенные сертификаты устройств.</string>
+
+<string name="walkthrough_welcome_lan_title">Напрямую по Wi-Fi, Ethernet или USB</string>
+
+<string name="walkthrough_welcome_lan_body">Трафик остаётся в вашей сети. Ретранслятор используется, только когда включено «Подключаться через мобильные данные».</string>
+
+<string name="walkthrough_welcome_local_title">Без учётной записи и облака</string>
+
+<string name="walkthrough_welcome_local_body">Ключи устройств защищены Windows DPAPI и Android Keystore.</string>
+
+<string name="walkthrough_permissions_title">Разрешения</string>
+
+<string name="walkthrough_permissions_subtitle">Давайте только то, чем пользуетесь. Любое разрешение можно изменить позже в настройках.</string>
+
+<string name="walkthrough_permissions_granted_badge">Дано %1$d из %2$d</string>
+
+<string name="walkthrough_perm_action_grant">Дать</string>
+
+<string name="walkthrough_perm_notif_title">Уведомления</string>
+
+<string name="walkthrough_perm_notif_does">Видите, скрывайте и отвечайте на уведомления телефона и управляйте медиа на ПК.</string>
+
+<string name="walkthrough_perm_battery_title">Батарея без ограничений</string>
+
+<string name="walkthrough_pair_title">Связать с ПК</string>
+
+<string name="walkthrough_pair_subtitle">Откройте Nectar Control на ПК. Отсканируйте его QR-код или выберите ПК ниже.</string>
+
+<string name="walkthrough_pair_ready_title">Связанный ПК</string>
+
+<string name="walkthrough_pair_device_online">%1$s · Подключено</string>
+
+<string name="walkthrough_pair_device_offline">%1$s · Не в сети</string>
+
+<string name="walkthrough_pair_scan_qr">Сканировать QR-код</string>
+
+<string name="walkthrough_pair_hide_qr">Скрыть сканер QR</string>
+
+<string name="walkthrough_pair_nearby_heading">ПК рядом</string>
+
+<string name="walkthrough_pair_usb_hint">Подключите USB-кабель с включённой отладкой по USB, чтобы связать автоматически.</string>
+
+<string name="guide_away_title">Подключение через мобильные данные</string>
+
+<string name="pair_link_title">Связать с %1$s?</string>
+
+<string name="pair_link_body">Открыта ссылка для связывания. Связывайте, только если вы сами только что отсканировали или открыли код этого устройства. Связанное устройство может получать уведомления и сообщения этого телефона.</string>
+
+<string name="pair_link_confirm">Связать</string>
+
+<string name="pair_link_cancel">Отмена</string>
+
+<string name="pair_link_unknown_pc">этим устройством</string>
+
+<string name="home_no_pc_body">Откройте Nectar Control на ПК с Windows или Linux, чтобы связать по QR-коду или поиском в локальной сети, или снова откройте пошаговую настройку.</string>
+
+<string name="settings_theme_artwork_color">Цвет обложки медиа</string>
+
+<string name="device_name_in_profile">%1$s (%2$s)</string>
+
+<string name="profile_work">Рабочий</string>
+
+<string name="profile_other">Второй профиль</string>
+
+<string name="relay_settings_title">Ретрансляторы iroh</string>
+
+<string name="pc_mirror_screen">Экран %1$d</string>
+
+<string name="pc_mirror_screen_desc">Экран %1$d из %2$d. Нажмите, чтобы перейти к следующему.</string>
+
+<string name="community_title">Сообщество</string>
+
+<string name="community_discord_title">Discord</string>
+
+<string name="community_x_title">𝕏</string>
+
+<string name="community_github_title">GitHub</string>
+
+<string name="remote_unsupported_device_text">Включите Elevated на %1$s, чтобы управлять им с этого телефона.</string>
+
+<string name="settings_own_name">Имя этого телефона</string>
+</resources>

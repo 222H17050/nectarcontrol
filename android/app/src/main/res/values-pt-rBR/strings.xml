@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+<string name="app_name">Nectar Control</string>
+
+<string name="pair_title">Parear com o PC</string>
+
+<string name="pair_show_title">Parear um celular ou tablet</string>
+
+<string name="pair_show_hint">No outro celular ou tablet, abra o Nectar Control, toque em Parear e escaneie este código.</string>
+
+<string name="pair_show_qr_desc">Código de pareamento para outro celular ou tablet</string>
+
+<string name="action_show_code">Parear um celular ou tablet</string>
+
+<string name="pair_scan_hint">No PC, abra o Nectar Control e aponte a câmera para o código exibido. No outro celular ou tablet, o código aparece em Parear um celular ou tablet.</string>
+
+<string name="pair_nearby_title">Parear com um dispositivo próximo</string>
+
+<string name="pair_nearby_hint">Abra o Nectar Control no PC e deixe a tela de pareamento aberta. Ele vai aparecer aqui.</string>
+
+<string name="pair_looking">Procurando PCs…</string>
+
+<string name="pair_joining">Pareando…</string>
+
+<string name="pair_connecting">Conectando a %1$s…</string>
+
+<string name="pair_waiting">Aguardando %1$s…</string>
+
+<string name="pair_check_code">Confira o código</string>
+
+<string name="pair_compare_hint">Confira se %1$s mostra o mesmo código. Assim, outra pessoa não consegue parear antes de você.</string>
+
+<string name="pair_done_title">Pareado</string>
+
+<string name="pair_done">%1$s está pareado com este celular.</string>
+
+<string name="pair_failed_title">Não foi possível parear</string>
+
+<string name="pair_failed_rejected">Os códigos não conferiram, então nada foi pareado.</string>
+
+<string name="pair_failed_declined">Um dos dispositivos recusou o pareamento.</string>
+
+<string name="pair_failed_expired">O código expirou. Gere outro no PC.</string>
+
+<string name="pair_failed_unreachable">Não foi possível acessar o PC. Confira se os dois estão na mesma rede.</string>
+
+<string name="pair_failed_not_pairing">O outro dispositivo não está pronto para parear. Abra a tela de pareamento dele e tente de novo.</string>
+
+<string name="pair_failed_other">Esse não é um código de pareamento do Nectar Control ou algo deu errado.</string>
+
+<string name="your_pc">seu PC</string>
+
+<string name="camera_permission_needed">O Nectar Control precisa acessar a câmera para ler o código de pareamento. Nada é gravado.</string>
+
+<string name="ringing_title">%1$s está fazendo seu celular tocar</string>
+
+<string name="ringing_title_unknown">Seu PC está fazendo seu celular tocar</string>
+
+<string name="settings_title">Configurações</string>
+
+<string name="settings_search">Pesquisar configurações</string>
+
+<string name="settings_search_none">Nenhuma configuração corresponde.</string>
+
+<string name="settings_appearance">Aparência</string>
+
+<string name="settings_theme">Tema</string>
+
+<string name="settings_mode">Modo</string>
+
+<string name="settings_language">Idioma</string>
+
+<string name="settings_dynamic_color">Cores do papel de parede</string>
+
+<string name="settings_devices">PCs</string>
+
+<string name="settings_about">Sobre</string>
+
+<string name="channel_pc_media">Mídia no seu PC</string>
+
+<string name="media_on">%1$s em %2$s</string>
+
+<string name="media_play">Reproduzir</string>
+
+<string name="media_pause">Pausar</string>
+
+<string name="media_next">Próximo</string>
+
+<string name="media_previous">Anterior</string>
+
+<string name="settings_control">Controle pelo PC</string>
+
+<string name="action_stop">Parar</string>
+
+<string name="action_close_all">Fechar tudo</string>
+
+<string name="background_title">Continue conectado em segundo plano</string>
+
+<string name="background_text">O Android está pausando o Nectar Control para economizar bateria, então o PC não consegue se conectar. Permita que o app continue em segundo plano.</string>
+
+<string name="settings_background_title">Segundo plano e bateria</string>
+
+<string name="settings_run_in_background">Manter em segundo plano</string>
+
+<string name="battery_open_oem_settings">Configurações de bateria</string>
+
+<string name="battery_guide_samsung">Em celulares Samsung: abra Informações do app › Bateria › selecione Sem restrições e, em Assistência do aparelho › Bateria › Limites de uso em segundo plano, confira se o Nectar Control nunca é suspenso.</string>
+
+<string name="battery_guide_xiaomi">Em celulares Xiaomi / HyperOS / MIUI: ative a Inicialização automática do Nectar Control. Em Informações do app › Economia de bateria, selecione Sem restrições.</string>
+
+<string name="battery_guide_oneplus">Em celulares OnePlus / OxygenOS: abra Informações do app › Uso da bateria › ative Permitir atividade em segundo plano e Permitir inicialização automática.</string>
+
+<string name="battery_guide_oppo_realme">Em celulares Oppo / Realme: abra Informações do app › Uso da bateria › ative Permitir atividade em segundo plano e Permitir inicialização automática.</string>
+
+<string name="battery_guide_vivo">Em celulares Vivo / Funtouch / OriginOS: abra Informações do app › Bateria › selecione Sem restrições (alto consumo de bateria em segundo plano) e permita a inicialização automática.</string>
+
+<string name="battery_guide_huawei">Em celulares Huawei / Honor: abra Inicialização de apps (Gerenciador do telefone) › desative Gerenciar automaticamente para o Nectar Control e mantenha Inicialização automática, Inicialização secundária e Executar em segundo plano ativadas.</string>
+
+<string name="battery_guide_pixel">Em celulares Pixel: abra Informações do app › Uso da bateria do app › toque em Permitir uso em segundo plano e selecione Sem restrições.</string>
+
+<string name="theme_hive">Hive</string>
+
+<string name="support_title">Apoiar o Nectar Control</string>
+
+<string name="settings_comb_motion">Favo animado</string>
+
+<string name="theme_bloom">Bloom</string>
+
+<string name="theme_graphite">Grafite</string>
+
+<string name="mode_light">Claro</string>
+
+<string name="mode_dark">Escuro</string>
+
+<string name="core_failed">O Nectar Control não conseguiu iniciar: %1$s</string>
+
+<string name="action_pair">Parear</string>
+
+<string name="action_pair_nearby">Parear com um dispositivo próximo</string>
+
+<string name="action_scan_instead">Escanear um código</string>
+
+<string name="action_codes_match">Os códigos conferem</string>
+
+<string name="action_codes_differ">Os códigos não conferem</string>
+
+<string name="action_try_again">Tentar de novo</string>
+
+<string name="action_cancel">Cancelar</string>
+
+<string name="action_allow_camera">Permitir câmera</string>
+
+<string name="action_ring_pc">Fazer o PC tocar</string>
+
+<string name="action_stop_ringing">Parar de tocar</string>
+
+<string name="action_stop_service">Desligar</string>
+
+<string name="action_unpair">Desparear</string>
+
+<string name="action_pair_new">Parear outro PC</string>
+
+<string name="action_refresh">Atualizar</string>
+
+<string name="action_unlock_pc">Desbloquear PC</string>
+
+<string name="pc_unlock_unavailable">Bloqueie o PC e tente novamente com os dois dispositivos conectados à mesma rede.</string>
+
+<string name="action_sleep_pc">Suspender</string>
+
+<string name="pc_restart_requested">Reinicialização solicitada para %1$s.</string>
+
+<string name="action_wake_pc">Acordar</string>
+
+<string name="action_disconnect">Desconectar</string>
+
+<string name="action_stop_reconnecting">Parar de tentar reconectar</string>
+
+<string name="action_reconnect">Reconectar</string>
+
+<string name="wake_waking">Acordando %1$s…</string>
+
+<string name="wake_timeout_title">%1$s ainda não acordou</string>
+
+<string name="wake_timeout_text">Confira se:\n• O Wake-on-LAN está ativado na BIOS/UEFI e nas configurações do adaptador de rede no Windows (Gerenciamento de Energia e Wake on Magic Packet).\n• %1$s está no cabo de rede, se foi desligado (acordar pelo Wi-Fi quase nunca funciona com o PC desligado).\n• Este celular está na mesma rede que %1$s.</string>
+
+<string name="wake_not_ready">Conecte-se a %1$s uma vez para que o celular reconheça o endereço de rede dele.</string>
+
+<string name="pc_locked">%1$s foi bloqueado.</string>
+
+<string name="pc_sleeping">%1$s está entrando em suspensão.</string>
+
+<string name="pc_hibernating">%1$s está hibernando.</string>
+
+<string name="pc_shutting_down">%1$s está desligando.</string>
+
+<string name="pc_actions_off">As ações de bloquear e suspender estão desativadas para este celular em %1$s.</string>
+
+<string name="channel_connection">Conexão</string>
+
+<string name="channel_ringing">Localizar meu celular</string>
+
+<string name="notification_connected_to">Conectado a %1$s</string>
+
+<plurals name="notification_connected_pcs">
+        <item quantity="one">Conectado a %1$d PC</item>
+        <item quantity="other">Conectado a %1$d PCs</item>
+    </plurals>
+
+<string name="notification_waiting">Aguardando seu PC</string>
+
+<string name="notification_usb_only">Somente USB: aguardando um cabo</string>
+
+<string name="notification_waiting_network">Aguardando Wi-Fi para chegar ao seu PC</string>
+
+<string name="notification_stopped_looking">Parou de procurar seu PC. Abra o Nectar Control para procurar de novo</string>
+
+<string name="notification_unknown_network">Não está procurando seu PC nesta rede</string>
+
+<string name="notification_not_paired">Ainda não pareado com um PC</string>
+
+<string name="action_remote_pc">Controlar o PC</string>
+
+<string name="action_back">Voltar</string>
+
+<string name="settings_remote">Controlar o PC</string>
+
+<string name="settings_volume_keys_control_pc">Botões de volume controlam o PC</string>
+
+<string name="settings_hide_from_recents">Ocultar dos apps recentes</string>
+
+<string name="settings_touchpad_sensitivity">Velocidade do touchpad</string>
+
+<string name="remote_mode_touchpad">Touchpad</string>
+
+<string name="remote_mode_air">Mouse aéreo</string>
+
+<string name="remote_mode_presentation">Apresentação</string>
+
+<string name="remote_touchpad_hint">Arraste para mover · toque para clicar · use dois dedos para clicar com o botão direito ou rolar · toque duas vezes e mantenha pressionado para arrastar</string>
+
+<string name="remote_air_hold">Mantenha pressionado para apontar para %1$s</string>
+
+<string name="remote_air_active">Movendo o ponteiro em %1$s · incline o celular ou toque para clicar</string>
+
+<string name="remote_air_hint">Mantenha o dedo na área de controle e incline o celular para mover o ponteiro · toque para clicar · arraste com dois dedos para rolar</string>
+
+<string name="gamepad_open">Controle</string>
+
+<string name="gamepad_title">Controle para %1$s</string>
+
+<string name="gamepad_close">Fechar</string>
+
+<string name="gamepad_retry">Tentar de novo</string>
+
+<string name="gamepad_connecting">Conectando um controle a %1$s…</string>
+
+<string name="gamepad_offline">%1$s está offline</string>
+
+<string name="gamepad_failed">Não foi possível conectar um controle a %1$s</string>
+
+<string name="gamepad_driver_title">%1$s precisa de um driver de controle</string>
+
+<string name="gamepad_driver_text">Instale o ViGEmBus em %1$s e tente de novo. Os jogos verão um controle de Xbox.</string>
+
+<string name="remote_air_no_gyro_title">Este celular não tem giroscópio</string>
+
+<string name="remote_air_no_gyro_text">O mouse aéreo usa o giroscópio para acompanhar a inclinação do celular. Use o modo Touchpad.</string>
+
+<string name="remote_left_click">Clique esquerdo</string>
+
+<string name="remote_right_click">Clique direito</string>
+
+<string name="remote_middle_click">Clique do meio</string>
+
+<string name="remote_keyboard">Teclado</string>
+
+<string name="remote_more_controls">Mais</string>
+
+<string name="remote_touchpad_only">Somente touchpad</string>
+
+<string name="remote_type_placeholder">Digite em %1$s…</string>
+
+<string name="remote_dictate">Ditar</string>
+
+<string name="remote_dictate_stop">Parar</string>
+
+<string name="remote_dictate_hint">Toque ou segure Ditar para falar em %1$s</string>
+
+<string name="remote_dictate_listening">Ouvindo para digitar em %1$s…</string>
+
+<string name="remote_dictate_typing">Digitando em %1$s…</string>
+
+<string name="remote_dictate_typed">Digitado em %1$s: “%2$s”</string>
+
+<string name="remote_dictate_no_recognizer">Este celular não tem reconhecimento de fala instalado.</string>
+
+<string name="remote_dictate_no_speech">Não ouvi nada. Toque ou segure Ditar para tentar de novo.</string>
+
+<string name="remote_dictate_error">O reconhecimento de fala não terminou. Toque ou segure Ditar para tentar de novo.</string>
+
+<string name="remote_dictate_permission_needed">O Nectar Control precisa de acesso ao microfone para ditar em %1$s.</string>
+
+<string name="remote_denied_title">Permita o controle em %1$s</string>
+
+<string name="remote_denied_text">Em %1$s, permita o controle deste celular no aviso do Nectar Control ou em Configurações › Dispositivos.</string>
+
+<string name="remote_offline_text">%1$s não está conectado agora.</string>
+
+<string name="remote_unsupported_text">Atualize o Nectar Control em %1$s para controlá-lo por este celular.</string>
+
+<string name="remote_slide_next">Próximo slide</string>
+
+<string name="remote_slide_prev">Anterior</string>
+
+<string name="remote_slide_start">Iniciar apresentação</string>
+
+<string name="remote_slide_stop">Encerrar apresentação</string>
+
+<string name="remote_slide_black">Tela preta</string>
+
+<string name="remote_laser_hold">Segure para usar o apontador laser</string>
+
+<string name="remote_laser_active">Apontador laser em %1$s · incline o celular ou arraste aqui</string>
+
+<string name="remote_volume_hint">Os botões de volume também mudam os slides enquanto esta tela está aberta.</string>
+
+<string name="remote_mode_screen">Tela</string>
+
+<string name="pc_mirror_connecting">Conectando a %1$s…</string>
+
+<string name="pc_mirror_capture_failed">Falha ao compartilhar a tela. Desbloqueie o PC, confira as permissões de compartilhamento e tente novamente.</string>
+
+<string name="pc_mirror_fullscreen">Tela inteira</string>
+
+<string name="pc_mirror_exit_fullscreen">Sair da tela inteira</string>
+
+<string name="pc_mirror_right_click">Clique direito</string>
+
+<string name="pc_mirror_task_view">Visão de Tarefas</string>
+
+<string name="pc_mirror_keyboard">Teclado</string>
+
+<string name="pc_mirror_hide_keyboard">Ocultar teclas</string>
+
+<string name="pc_mirror_enter">Enter</string>
+
+<string name="pc_mirror_backspace">Backspace</string>
+
+<string name="pc_mirror_quality_720p">720p</string>
+
+<string name="pc_mirror_quality_1080p">1080p</string>
+
+<string name="pc_mirror_quality_desc">Qualidade da transmissão: %1$s</string>
+
+<string name="pc_mirror_viewport_desc">Tela %1$s</string>
+
+<string name="channel_unlock_requests">Desbloqueio do PC</string>
+
+<string name="unlock_enroll_title">Deixar %1$s desbloquear com este celular?</string>
+
+<string name="unlock_enroll_text">A partir de agora sua digital pode desbloquear %1$s. Ela é pedida toda vez.</string>
+
+<string name="linux_unlock_enroll_text">Depois de aprovar, compare a impressão digital da chave de desbloqueio do Linux nos dois dispositivos.</string>
+
+<string name="linux_unlock_key_fingerprint">Impressão digital da chave de desbloqueio do Linux</string>
+
+<string name="linux_unlock_confirm_fingerprint">Antes de confirmar, compare esta impressão digital SHA-256 de %1$s (%2$s) com a exibida no seu PC.\n\n%3$s</string>
+
+<string name="unlock_request_title">Desbloquear %1$s?</string>
+
+<string name="unlock_request_text">Como %1$s</string>
+
+<string name="unlock_prompt_text">Só confirme se você estiver neste PC agora.</string>
+
+<string name="unlock_pc_toggle">Desbloquear este PC com sua digital</string>
+
+<string name="error_not_connected">O PC não está conectado agora.</string>
+
+<string name="error_not_paired">Esse PC não está mais pareado.</string>
+
+<string name="error_timed_out">O PC não respondeu a tempo.</string>
+
+<string name="error_unsupported">O app do PC ainda não suporta isso.</string>
+
+<string name="error_generic">Algo deu errado.</string>
+
+<string name="settings_home_card_color">Cor do cartão da tela inicial</string>
+
+<string name="settings_amoled">Preto puro (AMOLED)</string>
+
+<string name="deck_default_switch_window">Alternar janela</string>
+
+<string name="remote_key_ctrl">Ctrl</string>
+
+<string name="remote_key_alt">Alt</string>
+
+<string name="remote_key_shift">Shift</string>
+
+<string name="remote_key_win">Win</string>
+
+<string name="remote_key_esc">Esc</string>
+
+<string name="remote_key_esc_desc">Escape</string>
+
+<string name="remote_key_tab">Tab</string>
+
+<string name="remote_key_left_desc">Seta para a esquerda</string>
+
+<string name="remote_key_up_desc">Seta para cima</string>
+
+<string name="remote_key_down_desc">Seta para baixo</string>
+
+<string name="remote_key_right_desc">Seta para a direita</string>
+
+<string name="remote_key_home">Home</string>
+
+<string name="remote_key_end">End</string>
+
+<string name="remote_key_del">Del</string>
+
+<string name="remote_key_del_desc">Delete</string>
+
+<string name="remote_key_copy">Copiar</string>
+
+<string name="remote_key_paste">Colar</string>
+
+<string name="remote_key_undo">Desfazer</string>
+
+<string name="companion_wake_title">Ativar quando o PC estiver por perto (dispositivo complementar)</string>
+
+<string name="send_queue_full">A fila de envio está cheia. Limpe a fila ou espere os itens pendentes terminarem.</string>
+
+<string name="walkthrough_step_progress">Etapa %1$d de %2$d</string>
+
+<string name="walkthrough_action_skip">Pular configuração</string>
+
+<string name="walkthrough_action_get_started">Começar</string>
+
+<string name="walkthrough_action_done">Concluído</string>
+
+<string name="walkthrough_welcome_title">Conecte seu celular ao PC</string>
+
+<string name="walkthrough_welcome_subtitle">Notificações, chamadas, mensagens, arquivos, área de transferência, câmera e tela, compartilhados com o PC.</string>
+
+<string name="walkthrough_welcome_tls_title">Criptografado de ponta a ponta (TLS 1.3)</string>
+
+<string name="walkthrough_welcome_tls_body">Toda conexão usa certificados de dispositivo verificados pelos dois lados.</string>
+
+<string name="walkthrough_welcome_lan_title">Conexão direta por Wi-Fi, Ethernet ou USB</string>
+
+<string name="walkthrough_welcome_lan_body">O tráfego fica na sua rede. O retransmissor só é usado quando Conectar usando dados móveis está ativado.</string>
+
+<string name="walkthrough_welcome_local_title">Sem conta e sem nuvem</string>
+
+<string name="walkthrough_welcome_local_body">As chaves dos dispositivos ficam protegidas pelo Windows DPAPI e pelo Android Keystore.</string>
+
+<string name="walkthrough_permissions_title">Permissões</string>
+
+<string name="walkthrough_permissions_subtitle">Conceda só o que você usa. Dá para mudar qualquer permissão depois em Configurações.</string>
+
+<string name="walkthrough_permissions_granted_badge">%1$d de %2$d concedidas</string>
+
+<string name="walkthrough_perm_action_grant">Permitir</string>
+
+<string name="walkthrough_perm_notif_title">Notificações</string>
+
+<string name="walkthrough_perm_notif_does">Veja, dispense e responda às notificações do celular e controle a mídia no PC.</string>
+
+<string name="walkthrough_perm_battery_title">Bateria sem restrições</string>
+
+<string name="walkthrough_pair_title">Parear com o PC</string>
+
+<string name="walkthrough_pair_subtitle">Abra o Nectar Control no PC. Escaneie o código QR ou escolha seu PC abaixo.</string>
+
+<string name="walkthrough_pair_ready_title">PC pareado</string>
+
+<string name="walkthrough_pair_device_online">%1$s · Conectado</string>
+
+<string name="walkthrough_pair_device_offline">%1$s · Desconectado</string>
+
+<string name="walkthrough_pair_scan_qr">Escanear código QR</string>
+
+<string name="walkthrough_pair_hide_qr">Ocultar leitor de QR</string>
+
+<string name="walkthrough_pair_nearby_heading">PCs por perto</string>
+
+<string name="walkthrough_pair_usb_hint">Conecte um cabo USB com a depuração USB ativada para parear automaticamente.</string>
+
+<string name="guide_away_title">Conectar usando dados móveis</string>
+
+<string name="pair_link_title">Parear com %1$s?</string>
+
+<string name="pair_link_body">Foi aberto um link de pareamento. Só pareie se você acabou de escanear ou abrir o código deste dispositivo. Um dispositivo pareado pode receber as notificações e mensagens deste celular.</string>
+
+<string name="pair_link_confirm">Parear</string>
+
+<string name="pair_link_cancel">Cancelar</string>
+
+<string name="pair_link_unknown_pc">este dispositivo</string>
+
+<string name="home_no_pc_body">Abra o Nectar Control no seu PC com Windows ou Linux para parear por código QR ou pela rede local, ou reabra o passo a passo de configuração.</string>
+
+<string name="settings_theme_artwork_color">Cor da capa da mídia</string>
+
+<string name="device_name_in_profile">%1$s (%2$s)</string>
+
+<string name="profile_work">Trabalho</string>
+
+<string name="profile_other">Segundo perfil</string>
+
+<string name="relay_settings_title">Servidores de retransmissão do iroh</string>
+
+<string name="pc_mirror_screen">Tela %1$d</string>
+
+<string name="pc_mirror_screen_desc">Mostrando a tela %1$d de %2$d. Toque para ver a próxima.</string>
+
+<string name="community_title">Comunidade</string>
+
+<string name="community_discord_title">Discord</string>
+
+<string name="community_x_title">𝕏</string>
+
+<string name="community_github_title">GitHub</string>
+
+<string name="remote_unsupported_device_text">Ative o Elevated em %1$s para controlá-lo deste celular.</string>
+
+<string name="settings_own_name">Nome deste celular</string>
+</resources>

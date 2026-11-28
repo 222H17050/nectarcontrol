@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+<string name="app_name">Nectar Control</string>
+
+<string name="pair_title">Ghép nối với PC của bạn</string>
+
+<string name="pair_show_title">Ghép nối điện thoại hoặc máy tính bảng</string>
+
+<string name="pair_show_hint">Trên điện thoại hoặc máy tính bảng kia, mở Nectar Control, chạm Ghép nối, rồi quét mã này.</string>
+
+<string name="pair_show_qr_desc">Mã ghép nối cho điện thoại hoặc máy tính bảng khác</string>
+
+<string name="action_show_code">Ghép nối điện thoại hoặc máy tính bảng thay vào đó</string>
+
+<string name="pair_scan_hint">Trên PC, mở Nectar Control. Hướng camera vào mã nó hiển thị. Điện thoại hoặc máy tính bảng khác hiển thị mã của nó trong mục Ghép nối điện thoại hoặc máy tính bảng.</string>
+
+<string name="pair_nearby_title">Ghép nối lân cận</string>
+
+<string name="pair_nearby_hint">Trên PC, mở Nectar Control và giữ màn hình ghép nối của nó mở. Nó sẽ xuất hiện ở đây.</string>
+
+<string name="pair_looking">Đang tìm PC…</string>
+
+<string name="pair_joining">Đang ghép nối…</string>
+
+<string name="pair_connecting">Đang kết nối tới %1$s…</string>
+
+<string name="pair_waiting">Đang chờ %1$s…</string>
+
+<string name="pair_check_code">Kiểm tra mã</string>
+
+<string name="pair_compare_hint">Hãy đảm bảo %1$s hiển thị cùng một mã. Điều này ngăn người khác ghép nối chen ngang.</string>
+
+<string name="pair_done_title">Đã ghép nối</string>
+
+<string name="pair_done">%1$s đã được ghép nối với điện thoại này.</string>
+
+<string name="pair_failed_title">Ghép nối không thành công</string>
+
+<string name="pair_failed_rejected">Các mã không khớp nên không có gì được ghép nối.</string>
+
+<string name="pair_failed_declined">Một trong hai thiết bị đã từ chối ghép nối.</string>
+
+<string name="pair_failed_expired">Mã đã hết hạn. Hãy hiển thị mã mới trên PC của bạn.</string>
+
+<string name="pair_failed_unreachable">Không thể kết nối tới PC. Hãy đảm bảo cả hai thiết bị đang ở cùng mạng.</string>
+
+<string name="pair_failed_not_pairing">Thiết bị kia chưa sẵn sàng ghép nối. Hãy mở màn hình ghép nối trên thiết bị đó rồi thử lại.</string>
+
+<string name="pair_failed_other">Đó không phải là mã ghép nối Nectar Control, hoặc đã có lỗi xảy ra.</string>
+
+<string name="your_pc">PC của bạn</string>
+
+<string name="camera_permission_needed">Nectar Control cần camera để quét mã ghép nối. Không có gì được ghi lại.</string>
+
+<string name="ringing_title">%1$s đang đổ chuông điện thoại của bạn</string>
+
+<string name="ringing_title_unknown">PC của bạn đang đổ chuông điện thoại của bạn</string>
+
+<string name="settings_title">Cài đặt</string>
+
+<string name="settings_search">Tìm trong cài đặt</string>
+
+<string name="settings_search_none">Không có cài đặt nào khớp.</string>
+
+<string name="settings_appearance">Giao diện</string>
+
+<string name="settings_theme">Chủ đề</string>
+
+<string name="settings_mode">Chế độ</string>
+
+<string name="settings_language">Ngôn ngữ</string>
+
+<string name="settings_dynamic_color">Màu từ ảnh nền</string>
+
+<string name="settings_devices">PC</string>
+
+<string name="settings_about">Giới thiệu</string>
+
+<string name="channel_pc_media">Phương tiện trên PC của bạn</string>
+
+<string name="media_on">%1$s trên %2$s</string>
+
+<string name="media_play">Phát</string>
+
+<string name="media_pause">Tạm dừng</string>
+
+<string name="media_next">Bài tiếp</string>
+
+<string name="media_previous">Bài trước</string>
+
+<string name="settings_control">Điều khiển từ PC của bạn</string>
+
+<string name="action_stop">Dừng</string>
+
+<string name="action_close_all">Đóng tất cả</string>
+
+<string name="background_title">Luôn truy cập được trong nền</string>
+
+<string name="background_text">Android đang tạm dừng Nectar Control để tiết kiệm pin, nên PC của bạn không thể truy cập nó. Hãy cho phép nó chạy trong nền.</string>
+
+<string name="settings_background_title">Chạy nền &amp; pin</string>
+
+<string name="settings_run_in_background">Chạy trong nền</string>
+
+<string name="battery_open_oem_settings">Cài đặt pin</string>
+
+<string name="battery_guide_samsung">Trên Samsung: mở Thông tin ứng dụng › Pin › chọn Không giới hạn, và trong Device care › Pin › Giới hạn sử dụng nền hãy đảm bảo Nectar Control không bao giờ bị đưa vào chế độ ngủ.</string>
+
+<string name="battery_guide_xiaomi">Trên Xiaomi / HyperOS / MIUI: bật Tự khởi động cho Nectar Control, và trong Thông tin ứng dụng › Trình tiết kiệm pin chọn Không giới hạn.</string>
+
+<string name="battery_guide_oneplus">Trên OnePlus / OxygenOS: mở Thông tin ứng dụng › Mức sử dụng pin › bật Cho phép hoạt động nền và Cho phép tự khởi động.</string>
+
+<string name="battery_guide_oppo_realme">Trên Oppo / Realme: mở Thông tin ứng dụng › Mức sử dụng pin › bật Cho phép hoạt động nền và Cho phép tự khởi động.</string>
+
+<string name="battery_guide_vivo">Trên Vivo / Funtouch / OriginOS: mở Thông tin ứng dụng › Pin › chọn Không giới hạn (mức sử dụng điện nền cao) và cho phép Tự khởi động.</string>
+
+<string name="battery_guide_huawei">Trên Huawei / Honor: mở Khởi chạy ứng dụng (Phone Manager) › tắt Quản lý tự động cho Nectar Control và giữ Tự khởi động, Khởi động phụ và Chạy nền được bật.</string>
+
+<string name="battery_guide_pixel">Trên Pixel: mở Thông tin ứng dụng › Mức sử dụng pin của ứng dụng › chạm Cho phép sử dụng nền và chọn Không giới hạn.</string>
+
+<string name="theme_hive">Hive</string>
+
+<string name="support_title">Ủng hộ Nectar Control</string>
+
+<string name="settings_comb_motion">Tổ ong động</string>
+
+<string name="theme_bloom">Bloom</string>
+
+<string name="theme_graphite">Graphite</string>
+
+<string name="mode_light">Sáng</string>
+
+<string name="mode_dark">Tối</string>
+
+<string name="core_failed">Nectar Control không thể khởi động: %1$s</string>
+
+<string name="action_pair">Ghép nối</string>
+
+<string name="action_pair_nearby">Ghép nối lân cận thay thế</string>
+
+<string name="action_scan_instead">Quét mã thay vào đó</string>
+
+<string name="action_codes_match">Mã đã khớp</string>
+
+<string name="action_codes_differ">Không khớp</string>
+
+<string name="action_try_again">Thử lại</string>
+
+<string name="action_cancel">Hủy</string>
+
+<string name="action_allow_camera">Cho phép máy ảnh</string>
+
+<string name="action_ring_pc">Đổ chuông PC</string>
+
+<string name="action_stop_ringing">Ngừng đổ chuông</string>
+
+<string name="action_stop_service">Tắt</string>
+
+<string name="action_unpair">Hủy ghép nối</string>
+
+<string name="action_pair_new">Ghép nối PC khác</string>
+
+<string name="action_refresh">Làm mới</string>
+
+<string name="action_unlock_pc">Mở khóa PC</string>
+
+<string name="pc_unlock_unavailable">Khóa PC, rồi thử lại khi cả hai thiết bị kết nối với cùng một mạng.</string>
+
+<string name="action_sleep_pc">Ngủ</string>
+
+<string name="pc_restart_requested">Đã yêu cầu khởi động lại %1$s.</string>
+
+<string name="action_wake_pc">Đánh thức</string>
+
+<string name="action_disconnect">Ngắt kết nối</string>
+
+<string name="action_stop_reconnecting">Ngừng kết nối lại</string>
+
+<string name="action_reconnect">Kết nối lại</string>
+
+<string name="wake_waking">Đang đánh thức %1$s…</string>
+
+<string name="wake_timeout_title">%1$s vẫn chưa thức dậy</string>
+
+<string name="wake_timeout_text">Kiểm tra rằng:\n• Đã bật Wake-on-LAN trong BIOS/UEFI và trong cài đặt bộ điều hợp mạng trên Windows (Power Management và Wake on Magic Packet).\n• %1$s đang dùng Ethernet nếu máy đã tắt nguồn (đánh thức qua Wi-Fi hiếm khi hoạt động từ trạng thái tắt).\n• Điện thoại này nằm trên cùng mạng với %1$s.</string>
+
+<string name="wake_not_ready">Hãy kết nối với %1$s ít nhất một lần để điện thoại này ghi nhớ địa chỉ mạng của nó.</string>
+
+<string name="pc_locked">%1$s đã bị khóa.</string>
+
+<string name="pc_sleeping">%1$s sắp chuyển sang chế độ ngủ.</string>
+
+<string name="pc_hibernating">%1$s sắp chuyển sang chế độ ngủ đông.</string>
+
+<string name="pc_shutting_down">%1$s đang tắt.</string>
+
+<string name="pc_actions_off">Khóa và chế độ ngủ đã bị tắt cho điện thoại này trên %1$s.</string>
+
+<string name="channel_connection">Kết nối</string>
+
+<string name="channel_ringing">Tìm điện thoại</string>
+
+<string name="notification_connected_to">Đã kết nối với %1$s</string>
+
+<plurals name="notification_connected_pcs">
+        <item quantity="one">Đã kết nối với %1$d PC</item>
+        <item quantity="other">Đã kết nối với %1$d PC</item>
+    </plurals>
+
+<string name="notification_waiting">Đang chờ PC của bạn</string>
+
+<string name="notification_usb_only">Chỉ USB: đang chờ cáp</string>
+
+<string name="notification_waiting_network">Đang chờ Wi-Fi để kết nối với PC</string>
+
+<string name="notification_stopped_looking">Đã ngừng tìm PC. Mở Nectar Control để tìm lại</string>
+
+<string name="notification_unknown_network">Không tìm PC trên mạng này</string>
+
+<string name="notification_not_paired">Chưa ghép nối với PC nào</string>
+
+<string name="action_remote_pc">Điều khiển PC</string>
+
+<string name="action_back">Quay lại</string>
+
+<string name="settings_remote">Điều khiển PC của bạn</string>
+
+<string name="settings_volume_keys_control_pc">Nút âm lượng điều khiển PC</string>
+
+<string name="settings_hide_from_recents">Ẩn khỏi ứng dụng gần đây</string>
+
+<string name="settings_touchpad_sensitivity">Tốc độ Touchpad</string>
+
+<string name="remote_mode_touchpad">Touchpad</string>
+
+<string name="remote_mode_air">Air Mouse</string>
+
+<string name="remote_mode_presentation">Trình chiếu</string>
+
+<string name="remote_touchpad_hint">Kéo để di chuyển · Chạm để nhấp · Dùng hai ngón để nhấp chuột phải hoặc cuộn · Chạm đúp và giữ để kéo</string>
+
+<string name="remote_air_hold">Giữ để trỏ vào %1$s</string>
+
+<string name="remote_air_active">Đang điều khiển trên %1$s · nghiêng điện thoại hoặc chạm để nhấp</string>
+
+<string name="remote_air_hint">Giữ khu vực cảm ứng và nghiêng điện thoại để di chuyển con trỏ · Chạm để nhấp · Kéo hai ngón tay để cuộn</string>
+
+<string name="gamepad_open">Tay cầm</string>
+
+<string name="gamepad_title">Tay cầm cho %1$s</string>
+
+<string name="gamepad_close">Đóng</string>
+
+<string name="gamepad_retry">Thử lại</string>
+
+<string name="gamepad_connecting">Đang cắm tay cầm vào %1$s…</string>
+
+<string name="gamepad_offline">%1$s đang ngoại tuyến</string>
+
+<string name="gamepad_failed">Không cắm được tay cầm vào %1$s</string>
+
+<string name="gamepad_driver_title">%1$s cần trình điều khiển tay cầm</string>
+
+<string name="gamepad_driver_text">Cài ViGEmBus trên %1$s rồi thử lại. Trò chơi sẽ thấy một tay cầm Xbox.</string>
+
+<string name="remote_air_no_gyro_title">Điện thoại này không có con quay hồi chuyển</string>
+
+<string name="remote_air_no_gyro_text">Air Mouse dùng con quay hồi chuyển để theo dõi cách bạn nghiêng điện thoại. Hãy dùng chế độ Touchpad thay thế.</string>
+
+<string name="remote_left_click">Trái</string>
+
+<string name="remote_right_click">Phải</string>
+
+<string name="remote_middle_click">Giữa</string>
+
+<string name="remote_keyboard">Bàn phím</string>
+
+<string name="remote_more_controls">Thêm</string>
+
+<string name="remote_touchpad_only">Chỉ Touchpad</string>
+
+<string name="remote_type_placeholder">Gõ trên %1$s…</string>
+
+<string name="remote_dictate">Nhập giọng nói</string>
+
+<string name="remote_dictate_stop">Dừng</string>
+
+<string name="remote_dictate_hint">Chạm hoặc giữ Nhập giọng nói để nói vào %1$s</string>
+
+<string name="remote_dictate_listening">Đang lắng nghe để nhập vào %1$s…</string>
+
+<string name="remote_dictate_typing">Đang nhập trên %1$s…</string>
+
+<string name="remote_dictate_typed">Đã nhập trên %1$s: “%2$s”</string>
+
+<string name="remote_dictate_no_recognizer">Điện thoại này chưa cài đặt nhận dạng giọng nói.</string>
+
+<string name="remote_dictate_no_speech">Không nghe thấy gì. Chạm hoặc giữ Nhập giọng nói để thử lại.</string>
+
+<string name="remote_dictate_error">Nhận dạng giọng nói không hoàn tất được. Chạm hoặc giữ Nhập giọng nói để thử lại.</string>
+
+<string name="remote_dictate_permission_needed">Nectar Control cần quyền truy cập micrô để nhập giọng nói vào %1$s.</string>
+
+<string name="remote_denied_title">Cho phép điều khiển trên %1$s</string>
+
+<string name="remote_denied_text">Trên %1$s, hãy cho phép điều khiển từ điện thoại này trong lời nhắc của Nectar Control hoặc trong Cài đặt › Thiết bị.</string>
+
+<string name="remote_offline_text">%1$s hiện chưa kết nối.</string>
+
+<string name="remote_unsupported_text">Cập nhật Nectar Control trên %1$s để điều khiển từ điện thoại này.</string>
+
+<string name="remote_slide_next">Trang tiếp theo</string>
+
+<string name="remote_slide_prev">Trang trước</string>
+
+<string name="remote_slide_start">Bắt đầu trình chiếu</string>
+
+<string name="remote_slide_stop">Kết thúc trình chiếu</string>
+
+<string name="remote_slide_black">Màn hình đen</string>
+
+<string name="remote_laser_hold">Giữ để dùng bút laser</string>
+
+<string name="remote_laser_active">Bút laser trên %1$s · nghiêng điện thoại hoặc kéo ở đây</string>
+
+<string name="remote_volume_hint">Nút âm lượng cũng chuyển trang chiếu khi màn hình này đang mở.</string>
+
+<string name="remote_mode_screen">Màn hình</string>
+
+<string name="pc_mirror_connecting">Đang kết nối với %1$s…</string>
+
+<string name="pc_mirror_capture_failed">Không thể chia sẻ màn hình. Hãy mở khóa PC, kiểm tra quyền chia sẻ và thử lại.</string>
+
+<string name="pc_mirror_fullscreen">Toàn màn hình</string>
+
+<string name="pc_mirror_exit_fullscreen">Thoát toàn màn hình</string>
+
+<string name="pc_mirror_right_click">Chuột phải</string>
+
+<string name="pc_mirror_task_view">Task View</string>
+
+<string name="pc_mirror_keyboard">Bàn phím</string>
+
+<string name="pc_mirror_hide_keyboard">Ẩn phím</string>
+
+<string name="pc_mirror_enter">Enter</string>
+
+<string name="pc_mirror_backspace">Backspace</string>
+
+<string name="pc_mirror_quality_720p">720p</string>
+
+<string name="pc_mirror_quality_1080p">1080p</string>
+
+<string name="pc_mirror_quality_desc">Chất lượng phát: %1$s</string>
+
+<string name="pc_mirror_viewport_desc">Màn hình %1$s</string>
+
+<string name="channel_unlock_requests">Mở khóa PC</string>
+
+<string name="unlock_enroll_title">Cho phép mở khóa %1$s bằng điện thoại này?</string>
+
+<string name="unlock_enroll_text">Từ giờ vân tay của bạn có thể mở khóa %1$s. Lần nào cũng cần vân tay.</string>
+
+<string name="linux_unlock_enroll_text">Sau khi chấp thuận, hãy đối chiếu dấu vân tay của khóa mở khóa Linux trên cả hai thiết bị.</string>
+
+<string name="linux_unlock_key_fingerprint">Dấu vân tay của khóa mở khóa Linux</string>
+
+<string name="linux_unlock_confirm_fingerprint">Trước khi xác nhận, hãy đối chiếu dấu vân tay SHA-256 này của %1$s (%2$s) với dấu vân tay hiển thị trên máy tính.\n\n%3$s</string>
+
+<string name="unlock_request_title">Mở khóa %1$s?</string>
+
+<string name="unlock_request_text">Với tư cách %1$s</string>
+
+<string name="unlock_prompt_text">Chỉ xác nhận nếu bạn đang ở trước PC này.</string>
+
+<string name="unlock_pc_toggle">Mở khóa PC này bằng vân tay</string>
+
+<string name="error_not_connected">PC chưa kết nối lúc này.</string>
+
+<string name="error_not_paired">PC đó không còn được ghép nối nữa.</string>
+
+<string name="error_timed_out">PC không phản hồi kịp thời.</string>
+
+<string name="error_unsupported">Ứng dụng trên PC vẫn chưa hỗ trợ tính năng đó.</string>
+
+<string name="error_generic">Đã xảy ra lỗi.</string>
+
+<string name="settings_home_card_color">Màu thẻ màn hình chính</string>
+
+<string name="settings_amoled">Đen tuyền (AMOLED)</string>
+
+<string name="deck_default_switch_window">Chuyển cửa sổ</string>
+
+<string name="remote_key_ctrl">Ctrl</string>
+
+<string name="remote_key_alt">Alt</string>
+
+<string name="remote_key_shift">Shift</string>
+
+<string name="remote_key_win">Win</string>
+
+<string name="remote_key_esc">Esc</string>
+
+<string name="remote_key_esc_desc">Phím Escape</string>
+
+<string name="remote_key_tab">Tab</string>
+
+<string name="remote_key_left_desc">Phím mũi tên trái</string>
+
+<string name="remote_key_up_desc">Phím mũi tên lên</string>
+
+<string name="remote_key_down_desc">Phím mũi tên xuống</string>
+
+<string name="remote_key_right_desc">Phím mũi tên phải</string>
+
+<string name="remote_key_home">Home</string>
+
+<string name="remote_key_end">End</string>
+
+<string name="remote_key_del">Del</string>
+
+<string name="remote_key_del_desc">Phím Delete</string>
+
+<string name="remote_key_copy">Sao chép</string>
+
+<string name="remote_key_paste">Dán</string>
+
+<string name="remote_key_undo">Hoàn tác</string>
+
+<string name="companion_wake_title">Đánh thức khi PC ở gần (Companion Device)</string>
+
+<string name="send_queue_full">Hàng đợi gửi đã đầy. Hãy xóa hoặc chờ các mục đang chờ hoàn tất.</string>
+
+<string name="walkthrough_step_progress">Bước %1$d trên %2$d</string>
+
+<string name="walkthrough_action_skip">Bỏ qua thiết lập</string>
+
+<string name="walkthrough_action_get_started">Bắt đầu</string>
+
+<string name="walkthrough_action_done">Xong</string>
+
+<string name="walkthrough_welcome_title">Liên kết điện thoại và PC của bạn</string>
+
+<string name="walkthrough_welcome_subtitle">Thông báo, cuộc gọi, tin nhắn, tệp, bảng nhớ tạm, máy ảnh và màn hình, được chia sẻ với PC của bạn.</string>
+
+<string name="walkthrough_welcome_tls_title">Mã hóa đầu cuối (TLS 1.3)</string>
+
+<string name="walkthrough_welcome_tls_body">Mọi kết nối đều dùng chứng chỉ thiết bị được xác minh lẫn nhau.</string>
+
+<string name="walkthrough_welcome_lan_title">Trực tiếp qua Wi-Fi, Ethernet hoặc USB</string>
+
+<string name="walkthrough_welcome_lan_body">Lưu lượng ở lại trong mạng của bạn. Máy chủ chuyển tiếp chỉ được dùng khi “Connect over mobile data” đang bật.</string>
+
+<string name="walkthrough_welcome_local_title">Không cần tài khoản hay lưu trữ đám mây</string>
+
+<string name="walkthrough_welcome_local_body">Khóa thiết bị được bảo vệ bởi Windows DPAPI và Android Keystore.</string>
+
+<string name="walkthrough_permissions_title">Quyền</string>
+
+<string name="walkthrough_permissions_subtitle">Chỉ cấp những quyền bạn dùng. Bạn có thể thay đổi bất kỳ quyền nào sau này trong Cài đặt.</string>
+
+<string name="walkthrough_permissions_granted_badge">Đã cấp %1$d trên %2$d</string>
+
+<string name="walkthrough_perm_action_grant">Cấp</string>
+
+<string name="walkthrough_perm_notif_title">Thông báo</string>
+
+<string name="walkthrough_perm_notif_does">Xem, bỏ qua và trả lời thông báo điện thoại, và điều khiển media trên PC của bạn.</string>
+
+<string name="walkthrough_perm_battery_title">Pin không giới hạn</string>
+
+<string name="walkthrough_pair_title">Ghép nối với PC của bạn</string>
+
+<string name="walkthrough_pair_subtitle">Mở Nectar Control trên PC của bạn. Quét mã QR của PC hoặc chọn PC bên dưới.</string>
+
+<string name="walkthrough_pair_ready_title">PC đã ghép nối</string>
+
+<string name="walkthrough_pair_device_online">%1$s · Đã kết nối</string>
+
+<string name="walkthrough_pair_device_offline">%1$s · Ngoại tuyến</string>
+
+<string name="walkthrough_pair_scan_qr">Quét mã QR</string>
+
+<string name="walkthrough_pair_hide_qr">Ẩn máy quét QR</string>
+
+<string name="walkthrough_pair_nearby_heading">Các PC ở gần</string>
+
+<string name="walkthrough_pair_usb_hint">Cắm cáp USB có bật gỡ lỗi USB để tự động ghép nối.</string>
+
+<string name="guide_away_title">Kết nối qua dữ liệu di động</string>
+
+<string name="pair_link_title">Ghép nối với %1$s?</string>
+
+<string name="pair_link_body">Một liên kết ghép nối vừa được mở. Chỉ ghép nối nếu bạn vừa quét hoặc tự mở mã của thiết bị này. Thiết bị đã ghép nối có thể nhận thông báo và tin nhắn của điện thoại này.</string>
+
+<string name="pair_link_confirm">Ghép nối</string>
+
+<string name="pair_link_cancel">Hủy</string>
+
+<string name="pair_link_unknown_pc">thiết bị này</string>
+
+<string name="home_no_pc_body">Mở Nectar Control trên máy tính Windows hoặc Linux của bạn để ghép nối bằng mã QR hoặc tự động phát hiện trong mạng nội bộ, hoặc mở lại hướng dẫn thiết lập.</string>
+
+<string name="settings_theme_artwork_color">Màu từ ảnh bìa media</string>
+
+<string name="device_name_in_profile">%1$s (%2$s)</string>
+
+<string name="profile_work">Công việc</string>
+
+<string name="profile_other">Hồ sơ thứ hai</string>
+
+<string name="relay_settings_title">Máy chủ chuyển tiếp Iroh</string>
+
+<string name="pc_mirror_screen">Màn hình %1$d</string>
+
+<string name="pc_mirror_screen_desc">Đang hiện màn hình %1$d trên %2$d. Nhấn để chuyển sang màn hình tiếp theo.</string>
+
+<string name="community_title">Cộng đồng</string>
+
+<string name="community_discord_title">Discord</string>
+
+<string name="community_x_title">𝕏</string>
+
+<string name="community_github_title">GitHub</string>
+
+<string name="remote_unsupported_device_text">Bật Elevated trên %1$s để điều khiển nó từ điện thoại này.</string>
+
+<string name="settings_own_name">Tên của điện thoại này</string>
+</resources>
